@@ -5798,6 +5798,7 @@
   "RadioPermSelector": {
     "admin": "Admin",
     "adminDescription": "Allows users to access and manage all aspects of the radio system",
+    "allSystemPermissions": "all system permissions",
     "approveMembers": "Approve Members",
     "approveMembersDescription": "Allows users to approve or reject new members requesting access to the radio system",
     "call": "Call",
@@ -5835,6 +5836,7 @@
     "selectRank": "Select a rank",
     "selectThePrivateChannelsTheRankIsAllowedToJoin": "Select the private channels the rank is allowed to join",
     "setRadio": "Set Radio",
+    "shownSystemPermissions": "shown system permissions",
     "stun": "Stun",
     "stunDescription": "Allows users to stun other members in the radio system",
     "system": "System",
