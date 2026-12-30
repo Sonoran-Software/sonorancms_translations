@@ -4634,7 +4634,9 @@
     "showApiKey": "Show API key",
     "sync": "Sync",
     "syncOff": "Permission sync off",
-    "syncOn": "Permission sync on"
+    "syncOn": "Permission sync on",
+    "toggleAll": "Toggle all",
+    "toggleShown": "Toggle shown"
   },
   "Login": {
     "activated": "Activated",
