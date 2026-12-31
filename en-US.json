@@ -234,7 +234,18 @@
     "removedOneInactiveMember": "Removed one inactive member from the community.",
     "removedInactiveMembers": "Removed {count} inactive members from the community.",
     "removeInactiveMembers": "Remove inactive members",
-    "removeInactiveConsequence": "All matching members will be removed from {community}. They’ll need to rejoin."
+    "removeInactiveConsequence": "All matching members will be removed from {community}. They’ll need to rejoin.",
+    "rankAndStatus": "Rank and status",
+    "selectedCount": "{count} selected",
+    "selectedActions": "Actions for selected accounts ({count})",
+    "bulkSetRanks": "Set ranks",
+    "bulkChangeRanks": "Add or remove ranks",
+    "openAccount": "Open",
+    "accountOptions": "More actions for {name}",
+    "listView": "List",
+    "tableView": "Table",
+    "selectAccount": "Select {name}",
+    "searchUsername": "Search username"
   },
   "Aces": {
     "add": "Add",
@@ -1143,8 +1154,11 @@
   },
   "ClockInTypesConfigurator": {
     "addNewShiftType": "Add new shift type",
-    "clockInTypes": "Timeclock Shift Types",
-    "clockInTypesExplanation": "Custom shift types let users clock in under specific categories (e.g., Admin, Police). These categories can be filtered in rosters and reports."
+    "clockInTypes": "Shift types",
+    "clockInTypesExplanation": "Filter shifts by type in rosters and reports.",
+    "newShiftType": "New shift type",
+    "removeShiftType": "Remove shift type {name}",
+    "shiftType": "Shift type"
   },
   "cmsHelpAssistant": {
     "accessibility": {
@@ -2135,7 +2149,14 @@
     "noRobloxAccountLinked": "No Roblox Account Linked",
     "pointsLabel": "Points",
     "reasonLabel": "Reason",
-    "source": "Source:"
+    "source": "Source:",
+    "panelTitle": "Disciplinary points",
+    "searchMembers": "Search members",
+    "addPoints": "Add points",
+    "member": "Member",
+    "membersPerPage": "Members per page",
+    "showRecords": "View points for {name}",
+    "removeRecord": "Remove points from {date}"
   },
   "disciplinaryConfig": {
     "com_name": {
@@ -2173,31 +2194,37 @@
     "apiKey": "API Key",
     "back": "Back",
     "bot": "bot",
-    "commandAsShown": "command as shown above, following the prompts from the bot to verify your community.",
-    "commonInDiscord": "command in discord",
+    "commandAsShown": "command and follow the prompts to verify your community.",
+    "commonInDiscord": "command in Discord.",
     "communityUuid": "Community UUID",
     "continue": "Continue",
-    "copyID": "Copy the Community UUID & API Key Below",
+    "copyID": "Copy your CMS community UUID and API key.",
     "enterYour": "Enter your",
     "finish": "Finish",
     "inviteSonoranBot": "Invite Sonoran Bot",
-    "inviteStepFistPara": "In order to configure the Discord webhook logging you must invite the Sonoran Bot to your Discord server to be able to manage and create webhooks for logging!",
+    "inviteStepFistPara": "Invite Sonoran Bot to log CMS activity in your Discord server.",
     "inviteThe": "Invite the",
-    "inviteToAdditionalServers": "Invite to Additional Servers",
-    "onceSonoranBots": "Once Sonoran Bot is in all guilds and configured, click the Refresh Databutton to fetch bot data. This will notify you if you have missed any configurations or if Sonoran Bot is missing any permissions.",
-    "refreshData": "Refresh Data",
+    "inviteToAdditionalServers": "More servers",
+    "onceSonoranBots": "Refresh your channels to check for missing permissions or incomplete setup.",
+    "refreshData": "Refresh Discord data",
     "refreshDiscordChannelData": "Refresh Discord Channel Data",
-    "runSettingsCommand": "Run Settings Command",
+    "runSettingsCommand": "Run /settings",
     "runThe": "Run the",
     "settings": "/settings",
-    "settingUpRequires": "Setting up the bot requires you to have the 'Manage' Server permissions on the Discord server for security reasons. You must also have access to your server's API Key information.",
+    "settingUpRequires": "You need the Manage Server permission in Discord and access to your CMS API key.",
     "sonoranCadIdAndApiKey": "Sonoran CAD ID and API key",
-    "sonoranCmsIdAndApiKey": "Sonoran CMS ID and API key",
+    "sonoranCmsIdAndApiKey": "CMS community UUID and API key",
     "step1": "Step 1",
     "step2": "Step 2",
     "step3": "Step 3",
     "step4Optional": "Step 4 (Optional)",
-    "toAdditionServers": "to your additional discord server(s)"
+    "toAdditionServers": "to each additional Discord server.",
+    "copyCommunityUuid": "Copy community UUID",
+    "copyApiKey": "Copy API key",
+    "insufficientPermissions": "Insufficient permissions",
+    "cadCredentials": "Sonoran CAD credentials",
+    "checkSetup": "Check setup",
+    "connection": "Discord connection"
   },
   "DiscordChannelSelector": {
     "guild": "Guild"
@@ -3331,7 +3358,12 @@
     "settings": "Settings",
     "unableToUpdateStagesOrderingError": "Unable to update stages ordering, error:",
     "unknownUser": "Unknown User",
-    "youMustBeLoggedInToManageForms": "You must be logged in to manage forms"
+    "youMustBeLoggedInToManageForms": "You must be logged in to manage forms",
+    "deleteSubmission": "Delete submission",
+    "deleteSubmissionTitle": "Delete {name}’s submission?",
+    "submissionDetails": "{form} · {date}",
+    "searchForms": "Search forms",
+    "chooseForm": "Choose form"
   },
   "formOptionsDialog": {
     "newSubmission": "New Submission",
@@ -4730,10 +4762,11 @@
     "continueWithSonoran": "Continue with Sonoran"
   },
   "loginRestrictionsConfigurator": {
-    "allowedLoginMethods": "Allowed Login Methods",
+    "allowedLoginMethods": "Allowed login methods",
     "providerApple": "Apple",
     "providerDiscord": "Discord",
-    "providerSonoran": "Sonoran"
+    "providerSonoran": "Sonoran",
+    "lastMethod": "Turn on another login method to turn off {provider}."
   },
   "Logs": {
     "copiedLogToClipboard": "Copied log to clipboard!",
@@ -6200,17 +6233,17 @@
     "selectCommunityPage": "Select Community Page"
   },
   "selectPage": {
-    "addNewPage": "Add New Page",
+    "addNewPage": "New page",
     "anErrorOccuredWhileSelectingPageTemplate": "An error occured while selecting page template, try again.",
     "areYouSureYouWantToDeleteThisPage": "Are you sure you want to delete this page?",
     "blank": "Blank",
     "communityHomePage": "Community home page",
-    "copyPage": "Copy",
+    "copyPage": "Copy page",
     "createCustomPages": "Create custom webpages for your community!",
     "homepageUpdated": "Homepage updated!",
     "homepageUpdatedButDuringDiscoveryApproval": "Homepage updated, but during discovery approval it failed and disabled discovery due to:",
     "pageOptions": "Page options",
-    "searchPages": "Search Pages",
+    "searchPages": "Search pages",
     "selectPageTemplate": "Select Page Template",
     "sortModeActivatedDragAndDropTheRowsInThe": "Sort Mode Activated: Drag And Drop the rows in the order in which youd like them sorted.",
     "thereWasAProblemLoadingDataAboutThePage": "There was a problem loading data about the page",
@@ -6218,8 +6251,13 @@
     "thereWasAProblemSettingThePageAsHomepage": "There was a problem setting the page as homepage.",
     "thisPageIsSetToYourDashboardItCannotBeRe": "This page is set as your homepage, it cannot be removed.",
     "toolbarCustomization": "Toolbar Customization",
-    "websitePages": "Website Pages",
-    "yourCommunityPage": "Your Community Page"
+    "websitePages": "Website pages",
+    "yourCommunityPage": "Your Community Page",
+    "actionsFor": "Actions for {title}",
+    "homepage": "Homepage",
+    "setHomepage": "Set as homepage",
+    "confirmDelete": "Delete “{title}”?",
+    "noMatches": "No matching pages."
   },
   "selectRoster": {
     "selectRoster": "Select Roster"
@@ -6587,9 +6625,9 @@
     "previewImages": "Template Preview Images"
   },
   "TimezoneConfigurator": {
-    "timezoneMustBeSet": "Timezone must be set for your community!",
-    "timezoneSelection": "Timezone Selection",
-    "timezoneSelectionExplanation": "Determines the timezone for add/remove rank actions, roster activity values, and related time-based operations."
+    "timezoneMustBeSet": "Choose a time zone.",
+    "timezoneSelection": "Time zone",
+    "timezoneSelectionExplanation": "Used for scheduled rank changes and roster activity."
   },
   "ToolbarLinks": {
     "button": "Button",
