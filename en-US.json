@@ -4285,43 +4285,44 @@
     "createCustomFormsForWhitelistApplicationsLOARequestsAndMoreP": "Create custom forms for whitelist applications, LOA requests, and more. Powerful stage automations can update user ranks, sync rosters, trigger notifications, and handle repetitive workflow steps automatically.",
     "customCommunityRostersUpdateLiveWithMemberActivityStatusConn": "Custom community rosters update live with member activity status, connection time, ranks, and more. Trigger automations for status changes or update rosters directly from form stage actions.",
     "developers": {
-      "button": "Explore Developer Tools",
-      "description": "Build custom integrations for any game with free APIs, open-source libraries, and AI plugins.",
+      "button": "Developer tools",
+      "description": "Connect your game to CMS with APIs, open-source libraries and AI plugins.",
       "eyebrow": "Developer Tools",
       "titleAria": "We love developers.",
       "titlePrefix": "We",
-      "titleSuffix": "Developers."
+      "titleSuffix": "Developers.",
+      "heading": "APIs and plugins"
     },
     "faq": {
       "free": {
-        "answer": "Yes. Sonoran CMS includes a free tier with the core tools your community needs to manage members, permissions, forms, documents, and more in one place. Desktop and mobile apps are also free for all platforms.",
+        "answer": "Yes. The free plan includes members, ranks, documents and forms.",
         "question": "Is Sonoran CMS free?"
       },
       "guestAccess": {
-        "answer": "Migrating to Sonoran CMS is simple with the Google Drive migration tool. Log in, select your files, and import them into CMS. From there, CMS ranks handle document access automatically, so you no longer have to manually add or remove users on every file.",
-        "question": "My Google Drive permissions are a mess. How do I migrate?"
+        "answer": "Yes. Open Drive on sonorancms.com and choose New, then Import, then Import from Google Drive.",
+        "question": "Can I import files from Google Drive?"
       },
       "outsideFiveM": {
-        "answer": "Sonoran CMS works for any gaming community, with dedicated game panels for FiveM and ER:LC. These panels let you view and manage in-game players, vehicles, inventories, and more directly from CMS.",
-        "question": "Is Sonoran CMS just for FiveM and ER:LC communities?"
+        "answer": "Any gaming community can use CMS. FiveM and ER:LC also have dedicated game panels.",
+        "question": "Which games does CMS support?"
       },
       "setupTime": {
-        "answer": "Getting started with Sonoran CMS only takes a few minutes. Set up your community, configure the tools you need, and start managing everything from one place.",
-        "question": "How long does setup take?"
+        "answer": "Create a community, add a rank and invite members with your community link.",
+        "question": "How do I get started?"
       }
     },
     "formsAndApplications": "Forms and Applications",
-    "frequentlyAskedQuestions": "Frequently Asked Questions",
+    "frequentlyAskedQuestions": "Frequently asked questions",
     "gamePanelDocumentationAria": "{panel} game panel documentation",
     "gamePanelPreviewAlt": "{panel} game panel preview",
     "harnessAIPoweredAutomationToRunYourCommunityFasterSaferAndWi": "Harness AI-powered automation to run your community faster, safer, and with less manual work.",
     "heroSubtitle": "Run your gaming community in a single app with the Sonoran Community Management System!",
-    "integratedGamePanels": "Integrated Game Panels",
+    "integratedGamePanels": "Game panels",
     "keepYourFilesFormsAndWorkflowsOrganizedInOnePlace": "Keep your files, forms, and workflows organized in one place.",
     "learnMore": "Learn More",
     "manages": "Manages",
     "managesYourEntireGamingCommunity": "manages your entire gaming community.",
-    "manageYourGameOperationsWithNativePanelIntegrations": "Manage your game operations with native panel integrations.",
+    "manageYourGameOperationsWithNativePanelIntegrations": "Look up players, review activity and moderate your FiveM or ER:LC server.",
     "meta": {
       "description": "Manage your gaming community with Sonoran CMS. Bring forms, rosters, documents, permissions, websites, and automations together in one app.",
       "keywords": "gaming community, gaming app, Sonoran CMS, community management, forums, documents, whitelisting, in-game permissions, Discord integration, Teamspeak, gaming platform",
@@ -4334,18 +4335,18 @@
     },
     "modules": {
       "alt": {
-        "description": "Keep banned users from rejoining your community with advanced alternate account detection. Flag accounts using duplicate IPs, device IDs, VPN usage, and other identifiers, then use AI log search to quickly investigate recent member activity.",
+        "description": "Review accounts that share an IP address, Discord account or device.",
         "keyFeatures": {
           "investigateFlags": "Prevent banned users from applying or rejoining.",
           "ipFlags": "Detect duplicate IPs, device IDs, and VPN usage.",
           "loggingCenter": "Search member activity with AI-powered logs."
         },
-        "label": "Alt Detection",
+        "label": "Security",
         "promoImagePreview": "Alternate Account Detection Promo",
-        "title": "Alternate Account Detection"
+        "title": "Alt account detection"
       },
       "drive": {
-        "description": "Build and manage documents in your community’s file drive. With CMS rank-based permissions, access stays easy to control. Set which ranks can view or edit documents, then update a user’s ranks to automatically grant or remove access.",
+        "description": "Edit documents together and set file access by rank.",
         "keyFeatures": {
           "createDocuments": "Real-time collaborative documents.",
           "migrateGoogleDrive": "End the strain of manual document permission management.",
@@ -4356,18 +4357,18 @@
         "title": "Community Drive"
       },
       "forms": {
-        "description": "Create custom forms and applications for your members, then move submissions through each stage manually or with AI-assisted reviews. Form stage automations can update CMS ranks, manage system-wide permissions, send notifications, trigger webhooks, and more.",
+        "description": "Build forms, review submissions and assign ranks on approval.",
         "keyFeatures": {
           "aiProcessing": "Process submissions manually or with AI.",
           "customForms": "Build custom forms and member applications.",
           "patrolLog": "Automate ranks, permissions, notifications, and webhooks."
         },
-        "label": "Forms",
+        "label": "Applications",
         "promoImagePreview": "Forms Promo",
-        "title": "Custom Forms"
+        "title": "Forms and applications"
       },
       "permissions": {
-        "description": "Control community access from one centralized rank system. CMS ranks can manage permissions for file drive documents, private webpages, forms, and more — with optional Discord role syncing for faster updates across your community.",
+        "description": "Choose which ranks can manage members, edit files or review forms.",
         "keyFeatures": {
           "configureRanks": "Control access to files, pages, forms, and more.",
           "mergeAccounts": "Sync CMS ranks with Discord roles.",
@@ -4375,10 +4376,10 @@
         },
         "label": "Permissions",
         "promoImagePreview": "Permissions Promo",
-        "title": "Ranks and Permissions"
+        "title": "Rank permissions"
       },
       "rosters": {
-        "description": "Ditch the spreadsheet and track every member in one centralized roster. View in-game play time, ranks, Discord and Roblox identifiers, activity status, and more — then automate notifications for inactive members before they fall through the cracks.",
+        "description": "Search by name and see each member’s call sign, rank and patrol hours.",
         "keyFeatures": {
           "assignRanks": "Monitor member activity, ranks, and statuses.",
           "automations": "Track identifiers like Discord, Roblox, and more.",
@@ -4386,21 +4387,21 @@
         },
         "label": "Rosters",
         "promoImagePreview": "Rosters Promo",
-        "title": "Custom Rosters"
+        "title": "Member rosters"
       },
       "urls": {
-        "description": "Create short, shareable URLs for any destination. Track link performance with built-in metrics, manage redirects, and connect your own custom domains for branded links.",
+        "description": "Create a short link and see how many clicks it gets.",
         "keyFeatures": {
           "customSubdomains": "Track clicks and link performance.",
           "internalPaths": "Use custom domains for branded URLs.",
           "shortUrlFormats": "Shorten links to any destination."
         },
-        "label": "Short URLs",
+        "label": "Short links",
         "promoImagePreview": "Short URLs Promo",
-        "title": "URL Shortener"
+        "title": "URL shortener"
       },
       "website": {
-        "description": "Build your community website directly in the CMS, with support for custom domains. Create a central portal for current members, staff, and future prospects to access the information, tools, and resources they need.",
+        "description": "Start with a template and add your own text, images and links.",
         "keyFeatures": {
           "forums": "Use your own custom domain.",
           "galleries": "Create one portal for members, staff, and prospects.",
@@ -4408,7 +4409,7 @@
         },
         "label": "Website",
         "promoImagePreview": "Website Builder Promo",
-        "title": "Website Builder"
+        "title": "Website builder"
       }
     },
     "monthly": "Monthly",
@@ -4424,7 +4425,7 @@
     "shareAndLiveEditDocumentsAddWatermarkProtectionEmbedImagesAn": "Share and live-edit documents, add watermark protection, embed images and files, and automatically sync access permissions with CMS ranks.",
     "sonoranCmsLogoAlt": "Sonoran CMS logo",
     "support": {
-      "contactButton": "Contact Support",
+      "contactButton": "Contact support",
       "description": "Live chat support is available 7 days a week from real people who understand roleplay communities — with teams in the USA and UK.",
       "features": {
         "humans": "Human support",
@@ -4436,16 +4437,20 @@
         "us": "United States"
       },
       "googleBadge": "Google Reviews",
-      "reviewsButton": "Read Google Reviews",
+      "reviewsButton": "Read Google reviews",
       "titleHighlight": "5-Star Support.",
       "titleLead": "Your community deserves",
-      "widgetTitle": "Sonoran Support response times"
+      "widgetTitle": "Sonoran Support response times",
+      "heading": "Customer support"
     },
     "tabPanelImageFrameAria": "Tab panel image frame",
     "totalBilledQuarterly": "total billed quarterly",
     "useAIAssistedGradingToProcessFormSubmissionsAutomaticallyAnd": "Use AI-assisted grading to process form submissions automatically and route each one to the correct review stage.",
     "userManagement": "User Management",
     "viewDocumentation": "View Documentation",
+    "start": "Get started",
+    "readDocs": "Read the docs",
+    "moduleLabel": "Explore CMS features",
     "pricing": {
       "title": "Compare plans",
       "close": "Close pricing",
@@ -4456,7 +4461,11 @@
       "perMonth": "/mo",
       "cycle": "Billing frequency",
       "included": "Included"
-    }
+    },
+    "previewAlt": "{feature} in Sonoran CMS",
+    "managesYour": "manages your",
+    "viewGuide": "View guide",
+    "playerPreview": "ER:LC player activity and moderation tools"
   },
   "InfoBlocksForm": {
     "add": "Add",
