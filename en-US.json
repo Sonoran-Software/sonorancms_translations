@@ -1578,7 +1578,26 @@
     "votesTooltip": "Votes this community has received on Discovery.",
     "website": "Website",
     "widgetTitle": "Featured communities",
-    "widgetUnavailable": "Featured communities are temporarily unavailable."
+    "widgetUnavailable": "Featured communities are temporarily unavailable.",
+    "directoryTitle": "Community Discovery",
+    "spotlightTitle": "Community spotlight",
+    "spotlightHeading": "Spotlight",
+    "browseTitle": "Browse communities",
+    "aboutVoting": "How voting works",
+    "aboutVotingDetail": "Voting helps other players find a community.",
+    "gameFilter": "Filter by game",
+    "filterForGame": "Filter by {game}",
+    "searchByName": "Search communities",
+    "sortCommunities": "Sort communities",
+    "memberCount": "{count} member | {count} members",
+    "entryPlay": "Play",
+    "entryDiscord": "Join Discord",
+    "entryMissingGame": "This community has not linked a game server.",
+    "entryMissingDiscord": "This community has not linked Discord.",
+    "reasonGrowth": "Fast growing",
+    "reasonViews": "High traffic",
+    "reasonActive": "Highly active",
+    "reasonBump": "Recently bumped"
   },
   "communityDrive": {
     "assetFolders": "Asset Folders",
@@ -4426,7 +4445,18 @@
     "totalBilledQuarterly": "total billed quarterly",
     "useAIAssistedGradingToProcessFormSubmissionsAutomaticallyAnd": "Use AI-assisted grading to process form submissions automatically and route each one to the correct review stage.",
     "userManagement": "User Management",
-    "viewDocumentation": "View Documentation"
+    "viewDocumentation": "View Documentation",
+    "pricing": {
+      "title": "Compare plans",
+      "close": "Close pricing",
+      "oneLink": "Explore Sonoran One",
+      "bestValue": "Best value",
+      "mostPopular": "Most popular",
+      "save": "Save 25% on paid plans with quarterly billing.",
+      "perMonth": "/mo",
+      "cycle": "Billing frequency",
+      "included": "Included"
+    }
   },
   "InfoBlocksForm": {
     "add": "Add",
@@ -4688,7 +4718,8 @@
     "errorErrorWhileAttemptingToGetCommunityI": "[ERROR] Error while attempting to get community image due to custom domain!",
     "loginWithDiscord": "Login With Discord",
     "loginWithSonoran": "Login With Sonoran",
-    "signInWithApple": "Sign in with Apple"
+    "signInWithApple": "Sign in with Apple",
+    "continueWithSonoran": "Continue with Sonoran"
   },
   "loginRestrictionsConfigurator": {
     "allowedLoginMethods": "Allowed Login Methods",
@@ -4912,7 +4943,10 @@
     "leaveCommunity": "Leave Community",
     "leaveCommunityMessage": "Are you sure you want to leave this community? You will no longer be able to access any of the community's content.",
     "leaveCommunityTitle": "Leave Community Confirmation",
-    "togDefaultCom": "Toggle Default CMS Community"
+    "togDefaultCom": "Toggle Default CMS Community",
+    "noCommunities": "No communities yet",
+    "defaultCommunity": "Default community",
+    "setDefault": "Set as default"
   },
   "ModifyPermsDialog": {
     "cancel": "Cancel",
