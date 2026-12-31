@@ -6952,6 +6952,8 @@
     "copyAgentPrompt": "Copy setup prompt",
     "copyAgentFailed": "Could not copy the setup prompt.",
     "agentFallback": "{agent} didn’t open?",
+    "downloadAgent": "Download desktop app",
+    "agentPromptCopied": "Setup prompt copied",
     "identity": "Admin dashboard · {name}",
     "adminFallback": "Admin",
     "communityFallback": "Your community",
