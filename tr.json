@@ -4643,7 +4643,9 @@
     "showApiKey": "API Anahtarını Göster",
     "sync": "Senkronize Et",
     "syncOff": "İzin senkronizasyonu kapalı",
-    "syncOn": "İzin senkronizasyonu açık"
+    "syncOn": "İzin senkronizasyonu açık",
+    "toggleAll": "Tümünü değiştir",
+    "toggleShown": "Gösterimi değiştir"
   },
   "Login": {
     "activated": "Aktif",
@@ -5810,6 +5812,7 @@
   "RadioPermSelector": {
     "admin": "yönetici",
     "adminDescription": "Kullanıcıların radyo sisteminin tüm yönlerine erişmesine ve yönetmesine izin verir",
+    "allSystemPermissions": "Tüm Sistem İzinleri",
     "approveMembers": "Üyeleri Onayla",
     "approveMembersDescription": "Kullanıcıların radyo sistemine erişim isteyen yeni üyeleri onaylamasına veya reddetmesine izin verir",
     "call": "Ara",
@@ -5847,6 +5850,7 @@
     "selectRank": "Bir rütbe seçin",
     "selectThePrivateChannelsTheRankIsAllowedToJoin": "Rankın katılmasına izin verilen özel kanalları seçin",
     "setRadio": "radyoAyarlama",
+    "shownSystemPermissions": "Gösterilen Sistem İzinleri",
     "stun": "Sersemlet",
     "stunDescription": "Kullanıcıların radyo sistemindeki diğer üyeleri sersemletmesine olanak tanır",
     "system": "Sistem",

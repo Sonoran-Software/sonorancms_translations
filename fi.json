@@ -4643,7 +4643,9 @@
     "showApiKey": "Näytä API-avain",
     "sync": "Synkronoi",
     "syncOff": "Oikeuksien synkronointi pois päältä",
-    "syncOn": "Oikeuksien synkronointi päällä"
+    "syncOn": "Oikeuksien synkronointi päällä",
+    "toggleAll": "Vaihda kaikki",
+    "toggleShown": "Näytä/piilota"
   },
   "Login": {
     "activated": "Aktivoitu",
@@ -5810,6 +5812,7 @@
   "RadioPermSelector": {
     "admin": "ylläpitäjä",
     "adminDescription": "Sallii käyttäjien käyttää ja hallita radion järjestelmän kaikkia osa-alueita",
+    "allSystemPermissions": "kaikki järjestelmän oikeudet",
     "approveMembers": "Hyväksy jäsenet",
     "approveMembersDescription": "Sallii käyttäjien hyväksyä tai hylätä uusia jäseniä, jotka pyytävät pääsyä radiojärjestelmään",
     "call": "Soita",
@@ -5847,6 +5850,7 @@
     "selectRank": "Valitse arvo",
     "selectThePrivateChannelsTheRankIsAllowedToJoin": "Valitse yksityiset kanavat, joihin arvo saa liittyä",
     "setRadio": "asetaRadio",
+    "shownSystemPermissions": "näytetyt järjestelmän oikeudet",
     "stun": "Tainnutus",
     "stunDescription": "Sallii käyttäjien tainnuttaa muita jäseniä radiosysteemissä",
     "system": "Järjestelmä",

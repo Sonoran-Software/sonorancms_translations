@@ -4643,7 +4643,9 @@
     "showApiKey": "إظهار مفتاح API",
     "sync": "مزامنة",
     "syncOff": "مزامنة الإذن قيد الإيقاف",
-    "syncOn": "مزامنة الإذن قيد التشغيل"
+    "syncOn": "مزامنة الإذن قيد التشغيل",
+    "toggleAll": "تبديل الكل",
+    "toggleShown": "إظهار/إخفاء"
   },
   "Login": {
     "activated": "مفعل",
@@ -5810,6 +5812,7 @@
   "RadioPermSelector": {
     "admin": "المسؤول",
     "adminDescription": "يتيح للمستخدمين الوصول إلى جميع جوانب نظام الراديو وإدارتها",
+    "allSystemPermissions": "جميع أذونات النظام",
     "approveMembers": "الموافقة على الأعضاء",
     "approveMembersDescription": "يتيح للمستخدمين الموافقة على أو رفض الأعضاء الجدد الذين يطلبون الوصول إلى نظام الراديو",
     "call": "اتصل",
@@ -5847,6 +5850,7 @@
     "selectRank": "اختر رتبة",
     "selectThePrivateChannelsTheRankIsAllowedToJoin": "اختر القنوات الخاصة التي يُسمح للرتبة بالانضمام إليها",
     "setRadio": "تعيين الراديو",
+    "shownSystemPermissions": "أذونات النظام المعروضة",
     "stun": "إذهال",
     "stunDescription": "يسمح للمستخدمين بتخدير الأعضاء الآخرين في نظام الراديو",
     "system": "النظام",

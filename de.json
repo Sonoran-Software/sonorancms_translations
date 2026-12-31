@@ -4643,7 +4643,9 @@
     "showApiKey": "API-Schlüssel anzeigen",
     "sync": "Synchronisieren",
     "syncOff": "Berechtigungssynchronisierung aus",
-    "syncOn": "Berechtigungssynchronisierung an"
+    "syncOn": "Berechtigungssynchronisierung an",
+    "toggleAll": "Alle umschalten",
+    "toggleShown": "Sichtbar umschalten"
   },
   "Login": {
     "activated": "Aktiviert",
@@ -5810,6 +5812,7 @@
   "RadioPermSelector": {
     "admin": "Administrator",
     "adminDescription": "Ermöglicht Benutzern, auf alle Aspekte des Radiosystems zuzugreifen und sie zu verwalten",
+    "allSystemPermissions": "alle Systemberechtigungen",
     "approveMembers": "Mitglieder genehmigen",
     "approveMembersDescription": "Ermöglicht es Benutzern, neue Mitglieder, die Zugriff auf das Radiosystem anfragen, zu genehmigen oder abzulehnen",
     "call": "Anruf",
@@ -5847,6 +5850,7 @@
     "selectRank": "Wählen Sie einen Rang",
     "selectThePrivateChannelsTheRankIsAllowedToJoin": "Wähle die privaten Kanäle aus, denen der Rang beitreten darf",
     "setRadio": "Funkgerät einstellen",
+    "shownSystemPermissions": "angezeigte Systemberechtigungen",
     "stun": "Betäuben",
     "stunDescription": "Ermöglicht Benutzern, andere Mitglieder im Radiosystem zu betäuben",
     "system": "System",

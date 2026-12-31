@@ -4644,7 +4644,9 @@
     "showApiKey": "显示API密钥",
     "sync": "同步",
     "syncOff": "权限同步关闭",
-    "syncOn": "权限同步开启"
+    "syncOn": "权限同步开启",
+    "toggleAll": "切换全部",
+    "toggleShown": "切换显示"
   },
   "Login": {
     "activated": "已激活",
@@ -5811,6 +5813,7 @@
   "RadioPermSelector": {
     "admin": "管理员",
     "adminDescription": "允许用户访问并管理电台系统的各个方面",
+    "allSystemPermissions": "所有系统权限",
     "approveMembers": "批准成员",
     "approveMembersDescription": "允许用户批准或拒绝请求访问广播系统的新成员",
     "call": "呼叫",
@@ -5848,6 +5851,7 @@
     "selectRank": "选择一个等级",
     "selectThePrivateChannelsTheRankIsAllowedToJoin": "选择该等级允许加入的私密频道",
     "setRadio": "设置广播",
+    "shownSystemPermissions": "显示的系统权限",
     "stun": "眩晕",
     "stunDescription": "允许用户使电台系统中的其他成员昏迷",
     "system": "系统",
