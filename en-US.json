@@ -8088,16 +8088,16 @@
   "UpgradePreview": {
     "learnMore": "Learn more",
     "upgrade": "Upgrade",
-    "id": "Choose the ID members use to join your community.",
-    "domain": "Use your own domain for your community website.",
-    "security": "Find accounts that share an IP address, device or Discord account.",
-    "ailogs": "Ask a question to find matching log entries.",
-    "aiformprocessing": "Move applications to the next stage based on their AI score.",
-    "accounts": "Allow more members to join your community.",
-    "drive": "Store more files in your community Drive.",
-    "metrics": "Compare daily activity across custom date ranges.",
-    "url": "Create short links and see how often people use them.",
-    "branding": "Use your logo in browser tabs and remove the Sonoran CMS footer.",
-    "growth": "Compare member activity with the previous week or month."
+    "id": "Let members join with an ID you choose, like PINEVALLEY.",
+    "domain": "Publish your community website at a domain you own.",
+    "security": "Flag accounts that share an IP address, device or Discord account.",
+    "ailogs": "Ask who joined or changed a rank and see the matching logs.",
+    "aiformprocessing": "Score applications against your criteria and assign the next stage automatically.",
+    "accounts": "Let more than 100 members join your community.",
+    "drive": "Add space for shared documents, images and other files.",
+    "metrics": "Look back beyond 24 hours and compare activity across date ranges.",
+    "url": "Shorten links on your community domain and track clicks.",
+    "branding": "Show your logo in browser tabs and remove the Sonoran CMS footer.",
+    "growth": "Compare sign-ups, departures and active members over time."
   }
 }
