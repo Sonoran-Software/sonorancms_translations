@@ -6793,6 +6793,12 @@
     "thisListTakesPrecedenceOverTheAllowList": "This list takes precedence over the allow list."
   },
   "AdminDashboard": {
+    "agents": "AI Agents",
+    "connectAgent": "Connect {agent}",
+    "selectCommunity": "Select a community first.",
+    "copyAgentPrompt": "Copy setup prompt",
+    "copyAgentFailed": "Could not copy the setup prompt.",
+    "agentFallback": "{agent} didn’t open?",
     "identity": "Admin dashboard · {name}",
     "adminFallback": "Admin",
     "communityFallback": "Your community",
