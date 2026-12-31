@@ -29,7 +29,7 @@
     "selectCommunityProfile": "Select Community Profile"
   },
   "accountNotificationPreferences": {
-    "anErrorOccuredWhileUpdatingNotificationP": "An error occured while updating notification preferences, try again later. Error:",
+    "anErrorOccuredWhileUpdatingNotificationP": "Couldn’t save notification preferences. Try again.",
     "automaticActions": "Automatic actions",
     "calendar": "Calendar",
     "desktop": "Desktop",
@@ -50,7 +50,7 @@
     "willNotifyYouWhenAnEventIsPublishedWithi": "Get notified when someone publishes an event in this calendar.",
     "willNotifyYouWhenAnyFormYouSubmittedStat": "Get notified when the status of a form you submitted changes.",
     "willNotifyYouWhenAnyForumTopicIsCreatedW": "Get notified when someone starts a topic in this category.",
-    "willNotifyYouWhenThisFormTemplateIsSubmi": "Get notified when someone submits this form. Review submissions in Form Management.",
+    "willNotifyYouWhenThisFormTemplateIsSubmi": "Get notified when someone submits this form.",
     "willNotifyYouWithAERLCShiftReport": "Receive a report on Discord when an ER:LC shift ends.",
     "newTopics": "Forums · New topics",
     "newEvents": "Calendar · New events",
@@ -226,7 +226,6 @@
     "purgeInactiveAccountsWarning": "This can’t be undone.",
     "purgeCurrentCommunity": "this community",
     "inactivityDaysUnit": "days",
-    "purgeInactiveAccountsHint": "Minimum 30 days. For members who never signed in, CMS uses their join date.",
     "inactivityDaysRequired": "Enter a number of days.",
     "inactivityDaysInteger": "Days must be a whole number.",
     "inactivityDaysMinimum": "Enter at least 30 days.",
@@ -235,7 +234,7 @@
     "removedOneInactiveMember": "Removed one inactive member from the community.",
     "removedInactiveMembers": "Removed {count} inactive members from the community.",
     "removeInactiveMembers": "Remove inactive members",
-    "removeInactiveConsequence": "Members lose access to {community} and may lose access to linked services. They keep their Sonoran accounts."
+    "removeInactiveConsequence": "All matching members will be removed from {community}. They’ll need to rejoin."
   },
   "Aces": {
     "add": "Add",
@@ -485,7 +484,7 @@
     "commonupdate": "Update",
     "confirmFormDeletion": "Confirm Form Deletion",
     "copiedShareLinkToClipboardThisLinkWillNa": "Copied share link to clipboard! This link will navigate users to your application via Form Management, typically for Community Staff.",
-    "couldNotFindTheActualStageThusFoundUnkno": "Could not find the actual stage, thus found unknown.",
+    "couldNotFindTheActualStageThusFoundUnkno": "Stage unavailable.",
     "denied": "Denied",
     "description": "Description",
     "errorYouMustBeSignedInToBeAbleToSubmitAF": "Error: You must be signed in to be able to submit a form.",
@@ -979,7 +978,7 @@
     "syncFromCms": "Sync CAD permissions from CMS ranks",
     "permissionOverride": "CMS ranks override all CAD permissions for synced members.",
     "permissionHelp": "Sync can add or reactivate CAD members. Members without grants lose all CAD permissions.",
-    "syncAllConnections": "Sync all enabled connections",
+    "syncAllConnections": "Sync all",
     "syncStarted": "CAD sync started."
   },
   "CADIntegration": {
@@ -3440,7 +3439,7 @@
     "appReply": "Basic Reply Access",
     "appReplyAdmin": "Admin Reply Access",
     "appReplyMod": "Mod Reply Access",
-    "appSubmit": "Submit Application/Form",
+    "appSubmit": "Submit application or form",
     "appThirdPartySubmit": "Third Party Submit",
     "archiveForm": "Archive Form",
     "archiveOwn": "Archive Own Form",
@@ -3581,7 +3580,7 @@
     "titleIsRequired": "Title is required"
   },
   "forumCatPage": {
-    "accNotFound": "ACC NOT FOUND",
+    "accNotFound": "Unknown member",
     "archivedUser": "(Archived User)",
     "bannedUser": "(Banned User)",
     "kickedUser": "(Kicked User)",
@@ -3600,7 +3599,7 @@
     "unknownAccount": "Unknown Account"
   },
   "forumCatTable": {
-    "accNotFound": "ACC NOT FOUND",
+    "accNotFound": "Unknown member",
     "addSubcategory": "Add subcategory",
     "archivedUser": "(Archived User)",
     "bannedUser": "(Banned User)",
@@ -3674,7 +3673,7 @@
   },
   "ForumTopic": {
     "1SecAgo": "1 Sec ago",
-    "accNotFound": "ACC NOT FOUND",
+    "accNotFound": "Unknown member",
     "actions": "Actions",
     "archivedUser": "Archived User",
     "areYouSureYouWantTo": "Are you sure you want to",
@@ -5127,7 +5126,7 @@
     "public": "Public",
     "save": "Save",
     "selectADevice": "Select a device",
-    "theBordersWillNotBeVisibleOnSaveItsOnlyT": "The borders will not be visible on save, its only to help see the size of the sections of your page here",
+    "layoutGuides": "Layout guides",
     "thisPageIsCurrentlySetToPrivate": "This page is currently set to PRIVATE",
     "thisPageIsSetToPublicThisWillAllowAnyone": "Anyone can view this page.",
     "editPage": "Edit page",
@@ -5142,7 +5141,6 @@
     "makePublic": "Make public",
     "makePrivate": "Make private",
     "publicAction": "Allow anyone to view",
-    "publicWarning": "Direct rank selections clear immediately. Save the page to make it public.",
     "rankCount": "{count} rank | {count} ranks"
   },
   "permissionExpansionGroup": {
@@ -5234,7 +5232,7 @@
         "modifyTeamSpeakExplanation": "Granting this permission will allow a user to modify the TeamSpeak integration settings.",
         "modifyToolbarExplanation": "Granting this permission will allow a user with this rank to customize the toolbar settings for the community.",
         "protectDocumentsExplanation": "Granting this permission will allow a user with this rank to mark documents as protected, which enables watermarking and copy/paste protection.",
-        "purgeInactiveAccountsExplanation": "Allow this rank to permanently remove members who have been inactive for the selected number of days. Their Sonoran accounts remain."
+        "purgeInactiveAccountsExplanation": "Remove all members who meet the inactivity limit."
       }
     }
   },
@@ -5312,7 +5310,7 @@
     "allowsMembersToModifyTemplate": "Allows members to modify this form template in the Forms Builder.",
     "allowsMembersToPermanentlyBanOtherMember": "Allows members to permanently ban other members from the community if they have more power than the banned member.",
     "allowsMembersToPermanentlyDeleteDocumentsFr": "Allows members to permanently delete trashed documents from the drive.",
-    "allowsMembersToPurgeInactiveAccounts": "Allows permanent removal of members who have been inactive for the selected number of days. Their Sonoran accounts remain.",
+    "allowsMembersToPurgeInactiveAccounts": "Remove all members who meet the inactivity limit.",
     "allowsMembersToRemoveOtherMembersEventsWithinThisCat": "Allows members to remove other members events within this category.",
     "allowsMembersToRemoveOtherMembersFromThe": "Allows members to remove other members from the community if they have more power than the removed member. Kicked members can rejoin.",
     "allowsMembersToRemoveRowsOnThisRoster": "Allows members to remove rows on this roster.",
@@ -5607,7 +5605,7 @@
     "communitySettings": "Community Settings",
     "complaint": "Complaint",
     "confirmAccountDeletion": "Confirm Account Deletion",
-    "couldNotFindTheActualStageThusFoundUnkno": "Could not find the actual stage, thus found unknown.",
+    "couldNotFindTheActualStageThusFoundUnkno": "Stage unavailable.",
     "days": "Days",
     "deleteApiId": "Delete API ID",
     "disableApiId": "Disable API ID",
@@ -5960,25 +5958,26 @@
     "copied": "Copied",
     "copiedToClipboard": "Copied to Clipboard!",
     "copyAllPermissions": "Copy All Permissions",
-    "copyRankId": "Copy Rank Id",
+    "copyRankId": "Copy rank ID",
     "cosmetics": "Cosmetics",
     "creatingDepartmentsAndRanksDocuments": "Creating Departments and Ranks Documents",
     "creatingDepartmentsAndRanksTutorial": "Creating Departments and Ranks Tutorial",
+    "decreasePower": "Decrease rank power by one",
     "delete": "Delete",
     "duplicate": "Duplicate",
     "edit": "Edit",
     "editGroup": "Edit Group",
     "editNewRank": "Edit new rank",
     "editRankNameTest": "Edit Rank Name",
-    "forExampleYouCannotKick": "For example, you cannot kick",
     "groupName": "Group Name",
     "groupPermissions": "Group Permissions",
-    "hasHigherAuthority": "has higher authority.",
     "icon": "Icon",
     "importDiscordRolesToRanks": "Import Discord Roles to Ranks",
     "importedDiscordRolesToRanks": "Imported Discord Roles to Ranks!",
     "importRolesToRanks": "Import Roles to Ranks",
+    "increasePower": "Increase rank power by one",
     "invalidGuildSelectedTryAgain": "Invalid Guild Selected, try again.",
+    "invalidPower": "Enter a whole number from 0 to 100.",
     "issueRemovingRank": "Issue removing rank:",
     "learnHowToCreateDepartmentsAndRanks": "Learn how to Create Departments and Ranks",
     "linkADiscordGuild": "Link a Discord Guild",
@@ -5998,19 +5997,22 @@
     "power": "Power",
     "promotions": "Promotions",
     "rankColor": "Rank Color",
+    "rankEditor": "Rank editor",
     "rankIcon": "Rank Icon",
     "rankImage": "Rank Image",
+    "rankInfo": "Rank info",
     "rankManager": "Rank Manager",
     "rankManagerSubtitle": "Manage your community ranks, groups, and permissions.",
-    "rankName": "Rank Name",
-    "rankPowerDeterminesWho": "Rank Power determines who",
+    "rankName": "Rank name",
+    "rankPower": "Rank power",
+    "rankPowerHelp": "By default, members can only assign ranks below their highest power.",
     "ranks": "Ranks",
     "rankSettings": "Rank settings",
+    "removeRank": "Remove rank",
     "searchByRoleName": "Search by role name",
     "searchForPermissions": "Search for permissions",
     "selectedGuild": "Selected Guild:",
     "selectedGuildUnknown": "Selected Guild: Unknown",
-    "someonewhoHasHigherRankPower": "someonewho has higher rank power.",
     "theresNothingToPastePleaseCopy": "Theres nothing to paste, please copy",
     "thereWasAnIssueDeletingTheDepartment": "There was an issue deleting the group:"
   },
@@ -6317,7 +6319,7 @@
     "you": "You"
   },
   "specificSubscribedAccountNotificationPreference": {
-    "anErrorOccuredWhileUpdatingNotificationP": "An error occured while updating notification preferences, try again later. Error:",
+    "anErrorOccuredWhileUpdatingNotificationP": "Couldn’t save notification preferences. Try again.",
     "desktop": "Desktop",
     "discord": "Discord",
     "inbox": "Inbox",
@@ -6475,6 +6477,7 @@
     "copiedServerPermissions": "Copied Server Permissions",
     "copiedShiftTypesPermissions": "Copied ER:LC Permissions",
     "copiedSystemPermissions": "Copied System Permissions",
+    "drive": "Drive",
     "eRLCServers": "ERLC Servers",
     "forms": "Forms",
     "gameServers": "Game Servers",
@@ -6496,7 +6499,8 @@
     "servers": "Servers",
     "shiftTypes": "Shift Types",
     "shortURLs": "Short URLs",
-    "system": "System"
+    "system": "System",
+    "users": "Users"
   },
   "TeamspeakIntegration": {
     "addMapping": "Add Mapping",
@@ -6684,7 +6688,7 @@
     "cancel": "Cancel",
     "changeStage": "Change Stage",
     "copiedShareLinkToClipboardThisLinkWillNa": "Copied share link to clipboard! This link will navigate users to your application via Form Management, typically for Community Staff.",
-    "couldNotFindTheActualStageThusFoundUnkno": "Could not find the actual stage, thus found unknown.",
+    "couldNotFindTheActualStageThusFoundUnkno": "Stage unavailable.",
     "disableenableReplies": "Disable/Enable Replies",
     "failedToSubmitComment": "Failed to submit comment",
     "formReplies": "Form Replies",
@@ -6705,7 +6709,7 @@
     "cancel": "Cancel",
     "commonupdate": "Update",
     "copiedShareLinkToClipboardThisLinkWillNa": "Copied share link to clipboard! This link will navigate users to your application via Form Management, typically for Community Staff.",
-    "couldNotFindTheActualStageThusFoundUnkno": "Could not find the actual stage, thus found unknown.",
+    "couldNotFindTheActualStageThusFoundUnkno": "Stage unavailable.",
     "error": "ERROR",
     "errorAnErrorOccuredWhileQueryingFormSubm": "Error: An error occured while querying form submission. Try again later",
     "formReplies": "Form Replies",
