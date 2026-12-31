@@ -4643,7 +4643,9 @@
     "showApiKey": "Visa API-nyckel",
     "sync": "Synk",
     "syncOff": "Behörighetssynkronisering av",
-    "syncOn": "Behörighetssynkronisering på"
+    "syncOn": "Behörighetssynkronisering på",
+    "toggleAll": "Växla alla",
+    "toggleShown": "Växla visning"
   },
   "Login": {
     "activated": "Aktiverad",
@@ -5810,6 +5812,7 @@
   "RadioPermSelector": {
     "admin": "administratör",
     "adminDescription": "Gör det möjligt för användare att komma åt och hantera alla aspekter av radiosystemet",
+    "allSystemPermissions": "alla systembehörigheter",
     "approveMembers": "Godkänn medlemmar",
     "approveMembersDescription": "Gör det möjligt för användare att godkänna eller avvisa nya medlemmar som begär åtkomst till radiosystemet",
     "call": "Ring",
@@ -5847,6 +5850,7 @@
     "selectRank": "Välj en rang",
     "selectThePrivateChannelsTheRankIsAllowedToJoin": "Välj de privata kanalerna som graden får gå med i",
     "setRadio": "setRadio",
+    "shownSystemPermissions": "visade systembehörigheter",
     "stun": "Bedöva",
     "stunDescription": "Tillåter användare att bedöva andra medlemmar i radiosystemet",
     "system": "System",

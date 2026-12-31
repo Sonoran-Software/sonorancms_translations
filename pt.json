@@ -4643,7 +4643,9 @@
     "showApiKey": "Mostrar chave da API",
     "sync": "Sincronizar",
     "syncOff": "Sincronização de permissões desativada",
-    "syncOn": "Sincronização de permissões ativada"
+    "syncOn": "Sincronização de permissões ativada",
+    "toggleAll": "Alternar tudo",
+    "toggleShown": "Alternar exibido"
   },
   "Login": {
     "activated": "Ativado",
@@ -5810,6 +5812,7 @@
   "RadioPermSelector": {
     "admin": "Administrador",
     "adminDescription": "Permite aos usuários acessar e gerenciar todos os aspectos do sistema de rádio",
+    "allSystemPermissions": "todas as permissões do sistema",
     "approveMembers": "Aprovar Membros",
     "approveMembersDescription": "Permite aos usuários aprovar ou rejeitar novos membros que solicitam acesso ao sistema de rádio",
     "call": "Chamada",
@@ -5847,6 +5850,7 @@
     "selectRank": "Selecione uma Patente",
     "selectThePrivateChannelsTheRankIsAllowedToJoin": "Selecione os canais privados aos quais a patente tem permissão para entrar",
     "setRadio": "definirRádio",
+    "shownSystemPermissions": "permissões do sistema exibidas",
     "stun": "Atordoar",
     "stunDescription": "Permite que os usuários atordoem outros membros no sistema de rádio",
     "system": "Sistema",

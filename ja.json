@@ -4643,7 +4643,9 @@
     "showApiKey": "APIキーを表示",
     "sync": "同期",
     "syncOff": "権限同期オフ",
-    "syncOn": "権限同期オン"
+    "syncOn": "権限同期オン",
+    "toggleAll": "すべて切り替え",
+    "toggleShown": "表示を切り替え"
   },
   "Login": {
     "activated": "無効化されました",
@@ -5810,6 +5812,7 @@
   "RadioPermSelector": {
     "admin": "管理者",
     "adminDescription": "ユーザーがラジオシステムのすべての側面にアクセスして管理できるようにします",
+    "allSystemPermissions": "すべてのシステム権限",
     "approveMembers": "メンバーを承認",
     "approveMembersDescription": "ユーザーがラジオシステムへのアクセスをリクエストする新規メンバーを承認または拒否できるようにします",
     "call": "通話",
@@ -5847,6 +5850,7 @@
     "selectRank": "ランクを選択",
     "selectThePrivateChannelsTheRankIsAllowedToJoin": "ランクが参加できるプライベートチャンネルを選択",
     "setRadio": "無線を設定",
+    "shownSystemPermissions": "表示されているシステム権限",
     "stun": "スタン",
     "stunDescription": "ラジオシステム内の他のメンバーをスタンできるようにします",
     "system": "システム",

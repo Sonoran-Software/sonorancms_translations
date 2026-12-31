@@ -4643,7 +4643,9 @@
     "showApiKey": "Zobrazit API klíč",
     "sync": "Synchronizovat",
     "syncOff": "Synchronizace oprávnění vypnuta",
-    "syncOn": "Synchronizace oprávnění zapnuta"
+    "syncOn": "Synchronizace oprávnění zapnuta",
+    "toggleAll": "Přepnout vše",
+    "toggleShown": "Přepnout zobrazení"
   },
   "Login": {
     "activated": "Aktivováno",
@@ -5810,6 +5812,7 @@
   "RadioPermSelector": {
     "admin": "administrátor",
     "adminDescription": "Umožňuje uživatelům přistupovat ke všem aspektům rádia a spravovat je",
+    "allSystemPermissions": "všechna systémová oprávnění",
     "approveMembers": "Schválit členy",
     "approveMembersDescription": "Umožňuje uživatelům schvalovat nebo zamítat nové členy žádající o přístup k rádiovému systému",
     "call": "Hovor",
@@ -5847,6 +5850,7 @@
     "selectRank": "Vyberte hodnost",
     "selectThePrivateChannelsTheRankIsAllowedToJoin": "Vyberte soukromé kanály, do kterých se hodnost může připojit",
     "setRadio": "nastavitRadio",
+    "shownSystemPermissions": "zobrazená systémová oprávnění",
     "stun": "Omráčení",
     "stunDescription": "Umožňuje uživatelům omráčit ostatní členy v rádiovém systému",
     "system": "Systém",

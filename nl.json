@@ -4643,7 +4643,9 @@
     "showApiKey": "Toon API-sleutel",
     "sync": "Synchroniseren",
     "syncOff": "Machtigingensynchronisatie uit",
-    "syncOn": "Machtigingensynchronisatie aan"
+    "syncOn": "Machtigingensynchronisatie aan",
+    "toggleAll": "Alles omwisselen",
+    "toggleShown": "Weergegeven wisselen"
   },
   "Login": {
     "activated": "Geactiveerd",
@@ -5810,6 +5812,7 @@
   "RadioPermSelector": {
     "admin": "beheerder",
     "adminDescription": "Hiermee kunnen gebruikers toegang krijgen tot en alle aspecten van het radiosysteem beheren",
+    "allSystemPermissions": "alle systeemrechten",
     "approveMembers": "Leden goedkeuren",
     "approveMembersDescription": "Hiermee kunnen gebruikers nieuwe leden die toegang tot het radiosysteem aanvragen goedkeuren of afwijzen",
     "call": "Bellen",
@@ -5847,6 +5850,7 @@
     "selectRank": "Selecteer een Rang",
     "selectThePrivateChannelsTheRankIsAllowedToJoin": "Selecteer de privékanalen waaraan de rang mag deelnemen",
     "setRadio": "instellenRadio",
+    "shownSystemPermissions": "getoonde systeemrechten",
     "stun": "Verdoving",
     "stunDescription": "Staat gebruikers toe andere leden in het radio-systeem te verdoven",
     "system": "Systeem",

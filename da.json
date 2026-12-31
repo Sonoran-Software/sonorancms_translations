@@ -4643,7 +4643,9 @@
     "showApiKey": "Vis API-nøgle",
     "sync": "Synkroniser",
     "syncOff": "Tilladelsessynkronisering fra",
-    "syncOn": "Tilladelsessynkronisering til"
+    "syncOn": "Tilladelsessynkronisering til",
+    "toggleAll": "Skift alle",
+    "toggleShown": "Skift visning"
   },
   "Login": {
     "activated": "Aktiveret",
@@ -5810,6 +5812,7 @@
   "RadioPermSelector": {
     "admin": "administrator",
     "adminDescription": "Giver brugere adgang til og mulighed for at administrere alle aspekter af radiosystemet",
+    "allSystemPermissions": "alle systemtilladelser",
     "approveMembers": "Godkend medlemmer",
     "approveMembersDescription": "Giver brugere mulighed for at godkende eller afvise nye medlemmer, der anmoder om adgang til radiosystemet",
     "call": "Kald",
@@ -5847,6 +5850,7 @@
     "selectRank": "Vælg en rang",
     "selectThePrivateChannelsTheRankIsAllowedToJoin": "Vælg de private kanaler, som rang er tilladt at deltage i",
     "setRadio": "sætRadio",
+    "shownSystemPermissions": "viste systemtilladelser",
     "stun": "Bedøv",
     "stunDescription": "Giver brugere mulighed for at bedøve andre medlemmer i radiosystemet",
     "system": "System",
