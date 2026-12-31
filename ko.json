@@ -4645,7 +4645,8 @@
     "syncOff": "권한 동기화 꺼짐",
     "syncOn": "권한 동기화 켜짐",
     "toggleAll": "모두 전환",
-    "toggleShown": "표시 전환"
+    "toggleShown": "표시 전환",
+    "unlink": "연결 해제"
   },
   "Login": {
     "activated": "비활성화됨",
@@ -5184,7 +5185,6 @@
         "modifyDocumentsExplanation": "이 권한을 부여하면 이 등급의 사용자가 Sonoran CMS 커뮤니티 드라이브 내의 모든 문서를 관리할 수 있습니다.",
         "modifyIntegrationExplanation": "이 권한을 부여하면 이 등급의 사용자가 API 자격 증명을 사용자 지정하고 검색할 수 있습니다.",
         "modifyPagesExplanation": "이 권한을 부여하면 이 등급의 사용자가 커뮤니티의 페이지를 사용자 정의할 수 있습니다.",
-        "modifyShieldExplanation": "이 권한을 부여하면 사용자가 Sonoran Shield 설정을 수정할 수 있습니다.",
         "modifyTeamSpeakExplanation": "이 권한을 부여하면 사용자가 TeamSpeak 통합 설정을 수정할 수 있습니다.",
         "modifyToolbarExplanation": "이 권한을 부여하면 이 등급의 사용자가 커뮤니티의 도구 모음 설정을 사용자 정의할 수 있습니다.",
         "protectDocumentsExplanation": "이 권한을 부여하면 이 등급의 사용자가 문서를 보호된 상태로 표시할 수 있으며, 워터마킹 및 복사/붙여넣기 보호 기능이 활성화됩니다.",
@@ -5235,7 +5235,6 @@
     "allowsMembersToChangeProfileFieldTypesWi": "회원이 프로필 필드 유형을 변경할 수 있음",
     "allowsMembersToChangeRankSettingsWithinT": "구성원들이 계급 설정을 변경할 수 있습니다",
     "allowsMembersToChangeRosterStructuresWit": "구성원이 명단 구조를 변경할 수 있도록 허용합니다",
-    "allowsMembersToChangeSonoranShieldSettin": "사용자가 Sonoran Shield 설정을 변경할 수 있도록 허용합니다",
     "allowsMembersToChangeStageSettings": "멤버가 관리 패널의 양식 관리 내에서 이 양식 템플릿의 단계 설정을 변경할 수 있습니다.",
     "allowsMembersToChangeTeamspeakIntegratio": "멤버가 TeamSpeak 통합을 변경할 수 있습니다.",
     "allowsMembersToChangeTheCommunityToolbar": "멤버가 커뮤니티 툴바를 변경할 수 있습니다",
@@ -5344,7 +5343,6 @@
     "modifyIntegration": "API 통합 수정",
     "modifyPages": "페이지 수정",
     "modifyProfileFields": "프로필 필드 수정",
-    "modifyShield": "소노란 쉴드 수정",
     "modifyTeamSpeak": "팀스픽 수정",
     "ModifyToolbar": "도구 모음 수정",
     "protectDocuments": "문서 보호(드라이브)",
@@ -6125,13 +6123,6 @@
   "selectRoster": {
     "selectRoster": "이것은 출퇴근 기록 아이콘 오른쪽에 관리자 아이콘(톱니바퀴)을 표시하여 쉽게 접근할 수 있도록 하고 방해되지 않도록 합니다."
   },
-  "serverLink": {
-    "commonclose": "비밀번호",
-    "serverslinkemail": "계정 연결",
-    "serverslinklinkaccount": "생성",
-    "serverslinkpassword": "취소",
-    "serverslinksonoranserverslinkaccount": "이메일"
-  },
   "ServerSessionHandler": {
     "activeSession": "활성 세션",
     "ago": "전",
@@ -6143,23 +6134,6 @@
     "startSession": "세션 시작",
     "unknownAccount": "알 수 없는 계정",
     "unknownTime": "알 수 없는 시간"
-  },
-  "ServersIntegration": {
-    "anErrorOccuredWhileAddingAShieldFilterTr": "쉴드 필터를 제거하는 동안 오류가 발생했습니다. 나중에 다시 시도하세요.",
-    "anErrorOccuredWhileAddingAShieldFirewall": "쉴드 방화벽 규칙을 제거하는 동안 오류가 발생했습니다. 나중에 다시 시도하세요.",
-    "anErrorOccuredWhileGettingShieldsAvailab": "쉴드 필터를 가져오는 동안 오류가 발생했습니다. 나중에 다시 시도하세요.",
-    "anErrorOccuredWhileGettingShieldServersT": "쉴드 방화벽 규칙을 가져오는 동안 오류가 발생했습니다. 나중에 다시 시도하세요.",
-    "AnErrorOccuredWhileGettingShieldServersT": "쉴드 서버를 가져오는 동안 오류가 발생했습니다. 나중에 다시 시도하세요.",
-    "anErrorOccuredWhileGettingShieldsFilters": "쉴드 필터를 추가하는 동안 오류가 발생했습니다. 나중에 다시 시도하세요.",
-    "anErrorOccuredWhileGettingShieldsFirewal": "쉴드 방화벽 규칙을 추가하는 동안 오류가 발생했습니다. 나중에 다시 시도하세요.",
-    "anErrorOccuredWhileLinkingSonoranServers": "링크 제거",
-    "anErrorOccuredWhileRemovingAShieldFilter": "Sonoran 서버를 연결하는 동안 오류가 발생했습니다. 나중에 다시 시도하세요.",
-    "anErrorOccuredWhileRemovingAShieldFirewa": "쉴드 사용 가능한 필터를 가져오는 동안 오류가 발생했습니다. 나중에 다시 시도하세요.",
-    "anErrorOccuredWhileUnlinkingSonoranServe": "서버가 응답하지 않거나 요청이 전송되지 않았습니다. 잠시 후 다시 시도하세요.",
-    "anUnexpectedErrorOccurredPleaseContactSu": "부서 및 계급 생성 튜토리얼",
-    "areYouSureYouWantToUnlinkYourSonoranServ": "Sonoran Servers 연결 해제 중 오류가 발생했습니다. 나중에 다시 시도하세요.",
-    "removeLink": "Sonoran Servers 계정을 연결 해제하시겠습니까?",
-    "serverNotRespondingOrRequestNeverLeftPle": "예기치 않은 오류가 발생했습니다. 지원팀에 문의하세요."
   },
   "SharedActionsEditor": {
     "administration": "관리",
@@ -6181,56 +6155,12 @@
     "unlockMessages": "메시지 잠금 해제",
     "viewChannel": "채널 보기"
   },
-  "shieldFilter": {
-    "cancel": "CAD 동기화 튜토리얼",
-    "create": "CAD 동기화에 대해 알아보기"
-  },
-  "shieldPanel": {
-    "action": "작업:",
-    "addFilter": "필터 추가",
-    "addRule": "규칙 추가",
-    "allowOrBlock": "서버의 포트에서 IP를 허용하거나 차단합니다.",
-    "applicationFilters": "애플리케이션 필터",
-    "attackHistory": "공격 기록",
-    "attacks": "공격",
-    "close": "닫기",
-    "comment": "댓글",
-    "commonhelp": "도움말",
-    "destination": "대상 *",
-    "destinationPort": "대상 포트",
-    "filters": "필터",
-    "Filters": "필터",
-    "firewall": "방화벽",
-    "firewallRules": "방화벽 규칙",
-    "help": "도움말",
-    "history": "기록",
-    "learnAboutSonoranShield": "Sonoran Shield에 대해 배우기",
-    "linkYourServer": "서버 연결",
-    "myFilters": "내 필터",
-    "myServers": "내 서버:",
-    "noActiveServers": "활성 서버 없음",
-    "poweredByPath": "Path.net이 지원하는 우리의 모든 액세스 패널은 네트워크 공격을 완전히 종식시킵니다.",
-    "protocol": "프로토콜",
-    "save": "저장",
-    "search": "검색",
-    "sonoranShieldDocuments": "Sonoran Shield 문서",
-    "sonoranShieldKeeps": "Sonoran Shield는 커뮤니티를 게임에 유지하거나 환불을 보장합니다.",
-    "sonoranShieldNetworkDefense": "Sonoran Shield 네트워크 방어",
-    "sonoranShieldTutorial": "Sonoran Shield 튜토리얼",
-    "sourceASN": "소스 ASN *",
-    "sourceIP": "소스 IP *",
-    "sourcePort": "소스 포트",
-    "sourceType": "소스 유형 *",
-    "unlink": "연결 해제",
-    "viewHistoricalNetworkAttacksOnYourServer": "서버에 대한 과거 네트워크 공격 보기."
-  },
   "siteAi": {
     "applyToPreview": "미리 보기 적용",
     "couldNotGenerate": "사이트 AI가 이 초안을 생성하지 못했습니다.",
     "credits": "Site AI 크레딧",
     "creditsMultiplier": "{multiplier}× Site AI 크레딧",
     "cssSheetName": "사이트 AI · {pageTitle}",
-    "description": "빌드, 편집하거나 질문하세요. 이미지는 공개이며 AI 크레딧을 사용합니다.",
     "draftApplied": "Site AI 초안이 편집기 미리보기에 적용되었습니다. 페이지를 저장하여 게시하세요.",
     "draftInstructions": "미리 보기에 적용합니다. 저장하여 게시하세요.",
     "draftReady": "초안 준비됨",

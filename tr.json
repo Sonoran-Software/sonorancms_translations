@@ -4645,7 +4645,8 @@
     "syncOff": "İzin senkronizasyonu kapalı",
     "syncOn": "İzin senkronizasyonu açık",
     "toggleAll": "Tümünü değiştir",
-    "toggleShown": "Gösterimi değiştir"
+    "toggleShown": "Gösterimi değiştir",
+    "unlink": "Bağlantıyı Kaldır"
   },
   "Login": {
     "activated": "Aktif",
@@ -5184,7 +5185,6 @@
         "modifyDocumentsExplanation": "Bu iznin verilmesi, bu rütbeye sahip bir kullanıcının Sonoran CMS Topluluk Sürücüsü içindeki tüm belgeleri yönetmesine olanak tanır.",
         "modifyIntegrationExplanation": "Bu izni vermek, bu rütbeye sahip bir kullanıcının API kimlik bilgilerini özelleştirmesine ve almasına izin verecektir.",
         "modifyPagesExplanation": "Bu iznin verilmesi, bu rütbeye sahip bir kullanıcının topluluk için sayfaları özelleştirmesine olanak tanır.",
-        "modifyShieldExplanation": "Bu iznin verilmesi, bir kullanıcının Sonoran Shield ayarlarını değiştirmesine olanak tanır.",
         "modifyTeamSpeakExplanation": "Bu iznin verilmesi, bir kullanıcının TeamSpeak entegrasyon ayarlarını değiştirmesine olanak tanır.",
         "modifyToolbarExplanation": "Bu iznin verilmesi, bu rütbeye sahip bir kullanıcının topluluk için araç çubuğu ayarlarını özelleştirmesine olanak tanır.",
         "protectDocumentsExplanation": "Bu izni vermek, bu rütbedeki bir kullanıcının belgeleri korumalı olarak işaretlemesine izin verir, bu da filigran ekleme ve kopyalama/yapıştırma korumasını etkinleştirir.",
@@ -5235,7 +5235,6 @@
     "allowsMembersToChangeProfileFieldTypesWi": "üyelerinProfilAlanTürleriniDeğiştirmesineİzinVerir",
     "allowsMembersToChangeRankSettingsWithinT": "Üyelerin Rütbe Ayarlarını Değiştirmesini Sağlar",
     "allowsMembersToChangeRosterStructuresWit": "Üyelerin Liste Yapılarını Değiştirmesine İzin Verir",
-    "allowsMembersToChangeSonoranShieldSettin": "üzerelerinSonoranShieldAyarlarnıDeğiştirmelerineİzinVerir",
     "allowsMembersToChangeStageSettings": "Üyelerin Yönetici Panelinde Form Yönetimi içinde bu form şablonu için aşama ayarlarını değiştirmelerine olanak tanır.",
     "allowsMembersToChangeTeamspeakIntegratio": "üyelerinTeamSpeakEntegrasyonunuDeğiştirmesineİzinVerir",
     "allowsMembersToChangeTheCommunityToolbar": "üyelerinToplulukAraçÇubuğunuDeğiştirmesineİzinVerir",
@@ -5344,7 +5343,6 @@
     "modifyIntegration": "API Entegrasyonunu Değiştir",
     "modifyPages": "Sayfaları Değiştir",
     "modifyProfileFields": "Profil Alanlarını Düzenle",
-    "modifyShield": "Sonoran Shield'i Düzenle",
     "modifyTeamSpeak": "TeamSpeak'i Değiştir",
     "ModifyToolbar": "Araç Çubuğunu Değiştir",
     "protectDocuments": "Belgeleri Koru (Drive)",
@@ -6125,13 +6123,6 @@
   "selectRoster": {
     "selectRoster": "Listeyi Seç"
   },
-  "serverLink": {
-    "commonclose": "Kapat",
-    "serverslinkemail": "E-posta",
-    "serverslinklinkaccount": "Hesap Bağla",
-    "serverslinkpassword": "Şifre",
-    "serverslinksonoranserverslinkaccount": "Sonoran Sunucuları - Hesap Bağla"
-  },
   "ServerSessionHandler": {
     "activeSession": "Aktif Oturum",
     "ago": "önce",
@@ -6143,23 +6134,6 @@
     "startSession": "Oturumu Başlat",
     "unknownAccount": "Bilinmeyen Hesap",
     "unknownTime": "Bilinmeyen Zaman"
-  },
-  "ServersIntegration": {
-    "anErrorOccuredWhileAddingAShieldFilterTr": "Kalkan filtresi eklenirken bir hata oluştu. Daha sonra tekrar deneyin.",
-    "anErrorOccuredWhileAddingAShieldFirewall": "Kalkan güvenlik duvarı kuralı eklenirken bir hata oluştu. Daha sonra tekrar deneyin.",
-    "anErrorOccuredWhileGettingShieldsAvailab": "Kalkan mevcut filtreler alınırken bir hata oluştu. Daha sonra tekrar deneyin.",
-    "anErrorOccuredWhileGettingShieldServersT": "Kalkan sunucuları alınırken bir hata oluştu. Daha sonra tekrar deneyin.",
-    "AnErrorOccuredWhileGettingShieldServersT": "Kalkan sunucuları alınırken bir hata oluştu. Daha sonra tekrar deneyin.",
-    "anErrorOccuredWhileGettingShieldsFilters": "Kalkan filtreler alınırken bir hata oluştu. Daha sonra tekrar deneyin.",
-    "anErrorOccuredWhileGettingShieldsFirewal": "Kalkan güvenlik duvarı kuralları alınırken bir hata oluştu. Daha sonra tekrar deneyin.",
-    "anErrorOccuredWhileLinkingSonoranServers": "Sonoran Sunucuları bağlanırken bir hata oluştu. Daha sonra tekrar deneyin.",
-    "anErrorOccuredWhileRemovingAShieldFilter": "Kalkan filtresi kaldırılırken bir hata oluştu. Daha sonra tekrar deneyin.",
-    "anErrorOccuredWhileRemovingAShieldFirewa": "Kalkan güvenlik duvarı kuralı kaldırılırken bir hata oluştu. Daha sonra tekrar deneyin.",
-    "anErrorOccuredWhileUnlinkingSonoranServe": "Sonoran Servers bağlantısını kaldırırken bir hata oluştu. Daha sonra tekrar deneyin.",
-    "anUnexpectedErrorOccurredPleaseContactSu": "Beklenmeyen bir hata oluştu. Lütfen destek ile iletişime geçin.",
-    "areYouSureYouWantToUnlinkYourSonoranServ": "Sonoran Servers hesabınızın bağlantısını kaldırmak istediğinizden emin misiniz?",
-    "removeLink": "Bağlantıyı Kaldır",
-    "serverNotRespondingOrRequestNeverLeftPle": "Sunucu yanıt vermiyor veya istek hiç gönderilmedi, lütfen kısa bir süre sonra tekrar deneyin."
   },
   "SharedActionsEditor": {
     "administration": "Yönetim",
@@ -6181,56 +6155,12 @@
     "unlockMessages": "Mesajların Kilidini Aç",
     "viewChannel": "Kanalı Görüntüle"
   },
-  "shieldFilter": {
-    "cancel": "İptal",
-    "create": "Oluştur"
-  },
-  "shieldPanel": {
-    "action": "Eylem:",
-    "addFilter": "Filtre Ekle",
-    "addRule": "Kural Ekle",
-    "allowOrBlock": "Sunucunuzun portlarındaki IP'leri izin verin veya engelleyin.",
-    "applicationFilters": "Uygulama Filtreleri",
-    "attackHistory": "Saldırı Geçmişi",
-    "attacks": "Saldırılar",
-    "close": "Kapat",
-    "comment": "Yorum",
-    "commonhelp": "Yardım",
-    "destination": "Hedef *",
-    "destinationPort": "Hedef Bağlantı Noktası",
-    "filters": "Filtreler",
-    "Filters": "Filtreler",
-    "firewall": "Güvenlik Duvarı",
-    "firewallRules": "Güvenlik Duvarı Kuralları",
-    "help": "Yardım",
-    "history": "Geçmiş",
-    "learnAboutSonoranShield": "Sonoran Shield hakkında bilgi edinin",
-    "linkYourServer": "Sunucunuzu Bağlayın",
-    "myFilters": "Filtrelerim",
-    "myServers": "Sunucularım:",
-    "noActiveServers": "Aktif Sunucu Yok",
-    "poweredByPath": "Path.net tarafından desteklenen, tüm erişim panelimiz ağ saldırılarına bir son verir.",
-    "protocol": "Protokol",
-    "save": "Kaydet",
-    "search": "Ara",
-    "sonoranShieldDocuments": "Sonoran Shield Belgeleri",
-    "sonoranShieldKeeps": "Sonoran Shield, topluluğunuzu oyunda tutar veya paranızı geri verir.",
-    "sonoranShieldNetworkDefense": "Sonoran Shield Ağ Savunması",
-    "sonoranShieldTutorial": "Sonoran Shield Eğitimi",
-    "sourceASN": "Kaynak ASN *",
-    "sourceIP": "Kaynak IP *",
-    "sourcePort": "Kaynak Port",
-    "sourceType": "Kaynak Türü *",
-    "unlink": "Bağlantıyı Kaldır",
-    "viewHistoricalNetworkAttacksOnYourServer": "Sunucunuzdaki geçmiş ağ saldırılarını görüntüleyin."
-  },
   "siteAi": {
     "applyToPreview": "Ön izlemeye uygula",
     "couldNotGenerate": "Site AI bu taslağı oluşturamadı.",
     "credits": "Site AI kredisi",
     "creditsMultiplier": "{multiplier}× Site AI kredisi",
     "cssSheetName": "Site AI · {pageTitle}",
-    "description": "Oluşturun, düzenleyin veya bir soru sorun. Görseller herkese açıktır ve yapay zeka kredileri kullanır.",
     "draftApplied": "Site AI taslağı düzenleyici önizlemesine uygulandı. Yayınlamak için sayfayı kaydedin.",
     "draftInstructions": "Önizlemeye uygula. Yayınlamak için kaydet.",
     "draftReady": "Taslak hazır",

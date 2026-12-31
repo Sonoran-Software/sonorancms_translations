@@ -4645,7 +4645,8 @@
     "syncOff": "Tillatelsessynkronisering av",
     "syncOn": "Tillatelsessynkronisering på",
     "toggleAll": "Veksle alle",
-    "toggleShown": "Vis/skjul"
+    "toggleShown": "Vis/skjul",
+    "unlink": "Koble fra"
   },
   "Login": {
     "activated": "Aktivert",
@@ -5184,7 +5185,6 @@
         "modifyDocumentsExplanation": "Å gi denne tillatelsen vil tillate en bruker med denne rangeringen å administrere alle dokumenter innenfor Sonoran CMS Community Drive.",
         "modifyIntegrationExplanation": "Å gi denne tillatelsen vil tillate en bruker med denne rangeringen å tilpasse og hente API-legitimasjon.",
         "modifyPagesExplanation": "Å gi denne tillatelsen vil tillate en bruker med denne rangeringen å tilpasse sidene for fellesskapet.",
-        "modifyShieldExplanation": "Å gi denne tillatelsen vil tillate en bruker å endre Sonoran Shield-innstillingene.",
         "modifyTeamSpeakExplanation": "Å gi denne tillatelsen vil tillate en bruker å endre TeamSpeak-integrasjonsinnstillingene.",
         "modifyToolbarExplanation": "Å gi denne tillatelsen vil tillate en bruker med denne rangeringen å tilpasse verktøylinjeinnstillingene for fellesskapet.",
         "protectDocumentsExplanation": "Å gi denne tillatelsen vil tillate en bruker med denne rangen å markere dokumenter som beskyttet, noe som muliggjør vannmerkebeskyttelse og kopibeskyttelse.",
@@ -5235,7 +5235,6 @@
     "allowsMembersToChangeProfileFieldTypesWi": "lar medlemmene endre profilfelttyper",
     "allowsMembersToChangeRankSettingsWithinT": "lar medlemmene endre ranginnstillinger innenfo",
     "allowsMembersToChangeRosterStructuresWit": "lar medlemmer endre oppsett for lagstruktur",
-    "allowsMembersToChangeSonoranShieldSettin": "tillaterMedlemmerÅEndreSonoranShieldInnstillinger",
     "allowsMembersToChangeStageSettings": "Lar medlemmer endre trinninnstillinger for denne skjema malen innen Skjemahåndtering i det Administrative Panelet.",
     "allowsMembersToChangeTeamspeakIntegratio": "tillaterMedlemmerÅEndreTeamspeakIntegrasjon",
     "allowsMembersToChangeTheCommunityToolbar": "lar medlemmer endre verktøylinjen for fellesskapet",
@@ -5344,7 +5343,6 @@
     "modifyIntegration": "Endre API-integrasjon",
     "modifyPages": "Endre sider",
     "modifyProfileFields": "Endre profilfelt",
-    "modifyShield": "Endre Sonoran Shield",
     "modifyTeamSpeak": "Endre TeamSpeak",
     "ModifyToolbar": "Endre verktøylinje",
     "protectDocuments": "Beskytt dokumenter (Drive)",
@@ -6125,13 +6123,6 @@
   "selectRoster": {
     "selectRoster": "Velg Roster"
   },
-  "serverLink": {
-    "commonclose": "Lukk",
-    "serverslinkemail": "E-post",
-    "serverslinklinkaccount": "Koble til konto",
-    "serverslinkpassword": "Passord",
-    "serverslinksonoranserverslinkaccount": "Sonoran Servers - Koble til konto"
-  },
   "ServerSessionHandler": {
     "activeSession": "Aktiv Økt",
     "ago": "siden",
@@ -6143,23 +6134,6 @@
     "startSession": "Start Økt",
     "unknownAccount": "Ukjent Konto",
     "unknownTime": "Ukjent Tid"
-  },
-  "ServersIntegration": {
-    "anErrorOccuredWhileAddingAShieldFilterTr": "En feil oppstod under tillegg av et skjoldfilter. Prøv igjen senere.",
-    "anErrorOccuredWhileAddingAShieldFirewall": "En feil oppstod under tillegg av en skjold brannmurregel. Prøv igjen senere.",
-    "anErrorOccuredWhileGettingShieldsAvailab": "En feil oppstod under henting av skjoldets tilgjengelige filtre. Prøv igjen senere.",
-    "anErrorOccuredWhileGettingShieldServersT": "En feil oppstod under henting av skjoldservere. Prøv igjen senere.",
-    "AnErrorOccuredWhileGettingShieldServersT": "En feil oppstod under henting av skjoldservere. Prøv igjen senere.",
-    "anErrorOccuredWhileGettingShieldsFilters": "En feil oppstod under henting av skjoldets filtre. Prøv igjen senere.",
-    "anErrorOccuredWhileGettingShieldsFirewal": "En feil oppstod under henting av skjoldets brannmurregler. Prøv igjen senere.",
-    "anErrorOccuredWhileLinkingSonoranServers": "En feil oppstod under kobling av Sonoran-servere. Prøv igjen senere.",
-    "anErrorOccuredWhileRemovingAShieldFilter": "En feil oppstod under fjerning av et skjoldfilter. Prøv igjen senere.",
-    "anErrorOccuredWhileRemovingAShieldFirewa": "En feil oppstod under fjerning av en skjold brannmurregel. Prøv igjen senere.",
-    "anErrorOccuredWhileUnlinkingSonoranServe": "En feil oppstod under fjerning av koblingen til Sonoran Servers. Prøv igjen senere.",
-    "anUnexpectedErrorOccurredPleaseContactSu": "En uventet feil oppstod. Vennligst kontakt support.",
-    "areYouSureYouWantToUnlinkYourSonoranServ": "Er du sikker på at du vil fjerne koblingen til din Sonoran Servers-konto?",
-    "removeLink": "Fjern lenke",
-    "serverNotRespondingOrRequestNeverLeftPle": "Serveren svarer ikke eller forespørselen ble aldri sendt, vennligst prøv igjen om kort tid."
   },
   "SharedActionsEditor": {
     "administration": "Administrasjon",
@@ -6181,56 +6155,12 @@
     "unlockMessages": "Lås opp meldinger",
     "viewChannel": "Vis kanal"
   },
-  "shieldFilter": {
-    "cancel": "Avbryt",
-    "create": "Opprett"
-  },
-  "shieldPanel": {
-    "action": "Handling:",
-    "addFilter": "Legg til filter",
-    "addRule": "Legg til regel",
-    "allowOrBlock": "Tillat eller blokkér IP-er på serverens porter.",
-    "applicationFilters": "Applikasjonsfiltre",
-    "attackHistory": "Angrepshistorikk",
-    "attacks": "Angrep",
-    "close": "Lukk",
-    "comment": "Kommentar",
-    "commonhelp": "Hjelp",
-    "destination": "Destinasjon *",
-    "destinationPort": "Destinasjonsport",
-    "filters": "Filtre",
-    "Filters": "Filtre",
-    "firewall": "Brannmur",
-    "firewallRules": "Brannmurregler",
-    "help": "Hjelp",
-    "history": "Historikk",
-    "learnAboutSonoranShield": "Lær om Sonoran Shield",
-    "linkYourServer": "Koble til serveren din",
-    "myFilters": "Mine filtre",
-    "myServers": "Mine servere:",
-    "noActiveServers": "Ingen aktive servere",
-    "poweredByPath": "Drevet av Path.net, vår all-access panel setter en stopper for nettverksangrep en gang for alle.",
-    "protocol": "Protokoll",
-    "save": "Lagre",
-    "search": "Søk",
-    "sonoranShieldDocuments": "Sonoran Shield-dokumenter",
-    "sonoranShieldKeeps": "Sonoran Shield holder fellesskapet ditt i gang eller pengene tilbake.",
-    "sonoranShieldNetworkDefense": "Sonoran Shield Nettverksforsvar",
-    "sonoranShieldTutorial": "Sonoran Shield-veiledning",
-    "sourceASN": "Kilde-ASN *",
-    "sourceIP": "Kilde-IP *",
-    "sourcePort": "Kildeport",
-    "sourceType": "Kildetype *",
-    "unlink": "Koble fra",
-    "viewHistoricalNetworkAttacksOnYourServer": "Vis historiske nettverksangrep på serveren din."
-  },
   "siteAi": {
     "applyToPreview": "Bruk på forhåndsvisning",
     "couldNotGenerate": "Site AI kunne ikke generere dette utkastet.",
     "credits": "Site AI-kreditter",
     "creditsMultiplier": "{multiplier}× Site AI-kreditter",
     "cssSheetName": "Site AI · {pageTitle}",
-    "description": "Bygg, rediger eller still et spørsmål. Bilder er offentlige og bruker AI-kreditter.",
     "draftApplied": "Site-AI-utkast brukt i redigeringsforhåndsvisningen. Lagre siden for å publisere den.",
     "draftInstructions": "Bruk på forhåndsvisning. Lagre for å publisere.",
     "draftReady": "Utkast klart",

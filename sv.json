@@ -4645,7 +4645,8 @@
     "syncOff": "Behörighetssynkronisering av",
     "syncOn": "Behörighetssynkronisering på",
     "toggleAll": "Växla alla",
-    "toggleShown": "Växla visning"
+    "toggleShown": "Växla visning",
+    "unlink": "Avlänka"
   },
   "Login": {
     "activated": "Aktiverad",
@@ -5184,7 +5185,6 @@
         "modifyDocumentsExplanation": "Att bevilja denna behörighet kommer att tillåta en användare med denna rang att hantera alla dokument inom Sonoran CMS Community Drive.",
         "modifyIntegrationExplanation": "Att bevilja denna behörighet kommer att tillåta en användare med denna rang att anpassa och hämta API-referenser.",
         "modifyPagesExplanation": "Att bevilja denna behörighet kommer att tillåta en användare med denna rang att anpassa sidorna för gemenskapen.",
-        "modifyShieldExplanation": "Att bevilja denna behörighet kommer att tillåta en användare att ändra Sonoran Shield-inställningarna.",
         "modifyTeamSpeakExplanation": "Att bevilja denna behörighet kommer att tillåta en användare att ändra TeamSpeak-integrationsinställningarna.",
         "modifyToolbarExplanation": "Att bevilja denna behörighet kommer att tillåta en användare med denna rang att anpassa verktygsfältets inställningar för gemenskapen.",
         "protectDocumentsExplanation": "Att ge denna behörighet gör det möjligt för en användare med denna rang att markera dokument som skyddade, vilket möjliggör vattenmärkning och kopiera/klistra in-skydd.",
@@ -5235,7 +5235,6 @@
     "allowsMembersToChangeProfileFieldTypesWi": "tillåter medlemmar att ändra profilfältstyper",
     "allowsMembersToChangeRankSettingsWithinT": "tillåter medlemmar att ändra rankningsinställningar inom T",
     "allowsMembersToChangeRosterStructuresWit": "tillåter medlemmar att ändra förteckningsstrukturer",
-    "allowsMembersToChangeSonoranShieldSettin": "tillåterMedlemmarAttÄndraSonoranShieldInställningar",
     "allowsMembersToChangeStageSettings": "Låter medlemmar ändra sceninställningar för denna mall inom formulärhantering i administrationspanelen.",
     "allowsMembersToChangeTeamspeakIntegratio": "tillåterMedlemmarAttÄndraTeamspeakIntegration",
     "allowsMembersToChangeTheCommunityToolbar": "tillåterMedlemmarAttÄndraCommunityVerktygsfältet",
@@ -5344,7 +5343,6 @@
     "modifyIntegration": "Ändra API-integrering",
     "modifyPages": "Modifiera sidor",
     "modifyProfileFields": "Ändra profilfält",
-    "modifyShield": "Modifiera Sonoran Shield",
     "modifyTeamSpeak": "Ändra TeamSpeak",
     "ModifyToolbar": "Modifiera Verktygsfältet",
     "protectDocuments": "Skydda dokument (Drive)",
@@ -6125,13 +6123,6 @@
   "selectRoster": {
     "selectRoster": "Välj Roster"
   },
-  "serverLink": {
-    "commonclose": "Stäng",
-    "serverslinkemail": "E-post",
-    "serverslinklinkaccount": "Länka konto",
-    "serverslinkpassword": "Lösenord",
-    "serverslinksonoranserverslinkaccount": "Sonoran Servers - Länka konto"
-  },
   "ServerSessionHandler": {
     "activeSession": "Aktiv Session",
     "ago": "sedan",
@@ -6143,23 +6134,6 @@
     "startSession": "Starta Session",
     "unknownAccount": "Okänt Konto",
     "unknownTime": "Okänd Tid"
-  },
-  "ServersIntegration": {
-    "anErrorOccuredWhileAddingAShieldFilterTr": "Ett fel inträffade vid tillägg av ett skyddsfilter. Försök igen senare.",
-    "anErrorOccuredWhileAddingAShieldFirewall": "Ett fel inträffade vid tillägg av en skyddsbrandväggsregel. Försök igen senare.",
-    "anErrorOccuredWhileGettingShieldsAvailab": "Ett fel inträffade vid hämtning av skyddens tillgängliga filter. Försök igen senare.",
-    "anErrorOccuredWhileGettingShieldServersT": "Ett fel inträffade vid hämtning av skyddsservrar. Försök igen senare.",
-    "AnErrorOccuredWhileGettingShieldServersT": "Ett fel inträffade vid hämtning av skyddsservrar. Försök igen senare.",
-    "anErrorOccuredWhileGettingShieldsFilters": "Ett fel inträffade vid hämtning av skyddens filter. Försök igen senare.",
-    "anErrorOccuredWhileGettingShieldsFirewal": "Ett fel inträffade vid hämtning av skyddens brandväggsregler. Försök igen senare.",
-    "anErrorOccuredWhileLinkingSonoranServers": "Ett fel inträffade vid länkning av Sonoran-servrar. Försök igen senare.",
-    "anErrorOccuredWhileRemovingAShieldFilter": "Ett fel inträffade vid borttagning av ett skyddsfilter. Försök igen senare.",
-    "anErrorOccuredWhileRemovingAShieldFirewa": "Ett fel inträffade vid borttagning av en skyddsbrandväggsregel. Försök igen senare.",
-    "anErrorOccuredWhileUnlinkingSonoranServe": "Ett fel inträffade vid av-länkning av Sonoran Servers. Försök igen senare.",
-    "anUnexpectedErrorOccurredPleaseContactSu": "Ett oväntat fel inträffade. Vänligen kontakta supporten.",
-    "areYouSureYouWantToUnlinkYourSonoranServ": "Är du säker på att du vill av-länka ditt Sonoran Servers-konto?",
-    "removeLink": "Ta bort länk",
-    "serverNotRespondingOrRequestNeverLeftPle": "Servern svarar inte eller begäran lämnade aldrig, försök igen om en stund."
   },
   "SharedActionsEditor": {
     "administration": "Administration",
@@ -6181,56 +6155,12 @@
     "unlockMessages": "Lås Upp Meddelanden",
     "viewChannel": "Visa Kanal"
   },
-  "shieldFilter": {
-    "cancel": "Avbryt",
-    "create": "Skapa"
-  },
-  "shieldPanel": {
-    "action": "Åtgärd:",
-    "addFilter": "Lägg till filter",
-    "addRule": "Lägg till regel",
-    "allowOrBlock": "Tillåt eller blockera IP-adresser på din servers portar.",
-    "applicationFilters": "Applikationsfilter",
-    "attackHistory": "Attackhistorik",
-    "attacks": "Attacker",
-    "close": "Stäng",
-    "comment": "Kommentar",
-    "commonhelp": "Hjälp",
-    "destination": "Destination *",
-    "destinationPort": "Destinationsport",
-    "filters": "Filter",
-    "Filters": "Filter",
-    "firewall": "Brandvägg",
-    "firewallRules": "Brandväggsregler",
-    "help": "Hjälp",
-    "history": "Historik",
-    "learnAboutSonoranShield": "Lär dig om Sonoran Shield",
-    "linkYourServer": "Länka din server",
-    "myFilters": "Mina filter",
-    "myServers": "Mina servrar:",
-    "noActiveServers": "Inga aktiva servrar",
-    "poweredByPath": "Drivs av Path.net, vår all-access panel sätter stopp för nätverksattacker en gång för alla.",
-    "protocol": "Protokoll",
-    "save": "Spara",
-    "search": "Sök",
-    "sonoranShieldDocuments": "Sonoran Shield-dokument",
-    "sonoranShieldKeeps": "Sonoran Shield håller din community i spelet eller pengarna tillbaka.",
-    "sonoranShieldNetworkDefense": "Sonoran Shield Nätverksförsvar",
-    "sonoranShieldTutorial": "Sonoran Shield-handledning",
-    "sourceASN": "Källa ASN *",
-    "sourceIP": "Källa IP *",
-    "sourcePort": "Källport",
-    "sourceType": "Källtyp *",
-    "unlink": "Avlänka",
-    "viewHistoricalNetworkAttacksOnYourServer": "Visa historiska nätverksattacker mot din server."
-  },
   "siteAi": {
     "applyToPreview": "Tillämpa på förhandsvisning",
     "couldNotGenerate": "Site AI kunde inte generera detta utkast.",
     "credits": "Site AI-krediter",
     "creditsMultiplier": "{multiplier}× Site AI-krediter",
     "cssSheetName": "Webbplats-AI · {pageTitle}",
-    "description": "Bygg, redigera eller ställ en fråga. Bilder är offentliga och använder AI-krediter.",
     "draftApplied": "Webbplats-AI-utkast tillämpat på redigerarens förhandsvisning. Spara sidan för att publicera den.",
     "draftInstructions": "Tillämpa på förhandsvisning. Spara för att publicera.",
     "draftReady": "Utkast klart",

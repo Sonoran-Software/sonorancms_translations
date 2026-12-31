@@ -4646,7 +4646,8 @@
     "syncOff": "权限同步关闭",
     "syncOn": "权限同步开启",
     "toggleAll": "切换全部",
-    "toggleShown": "切换显示"
+    "toggleShown": "切换显示",
+    "unlink": "取消链接"
   },
   "Login": {
     "activated": "已激活",
@@ -5185,7 +5186,6 @@
         "modifyDocumentsExplanation": "授予此权限将允许具有此等级的用户管理 Sonoran CMS 社区驱动器中的所有文档。",
         "modifyIntegrationExplanation": "授予此权限将允许具有此等级的用户自定义和获取API凭证。",
         "modifyPagesExplanation": "授予此权限将允许具有此等级的用户自定义社区的页面。",
-        "modifyShieldExplanation": "授予此权限将允许用户修改 Sonoran Shield 设置。",
         "modifyTeamSpeakExplanation": "授予此权限将允许用户修改 TeamSpeak 集成设置。",
         "modifyToolbarExplanation": "授予此权限将允许具有此等级的用户自定义社区的工具栏设置。",
         "protectDocumentsExplanation": "授予此权限将允许拥有此等级的用户将文档标记为受保护，从而启用水印和复制/粘贴保护。",
@@ -5236,7 +5236,6 @@
     "allowsMembersToChangeProfileFieldTypesWi": "允许成员更改资料字段类型",
     "allowsMembersToChangeRankSettingsWithinT": "允许成员在其中更改等级设置",
     "allowsMembersToChangeRosterStructuresWit": "允许成员更改名册结构",
-    "allowsMembersToChangeSonoranShieldSettin": "允许成员更改Sonoran Shield设置",
     "allowsMembersToChangeStageSettings": "允许成员在管理面板的表单管理中更改此表单模板的阶段设置。",
     "allowsMembersToChangeTeamspeakIntegratio": "允许成员更改TeamSpeak集成",
     "allowsMembersToChangeTheCommunityToolbar": "允许成员更改社区工具栏",
@@ -5345,7 +5344,6 @@
     "modifyIntegration": "修改 API 集成",
     "modifyPages": "修改页面",
     "modifyProfileFields": "修改资料字段",
-    "modifyShield": "修改 Sonoran Shield",
     "modifyTeamSpeak": "修改TeamSpeak",
     "ModifyToolbar": "修改工具栏",
     "protectDocuments": "保护文档（Drive）",
@@ -6126,13 +6124,6 @@
   "selectRoster": {
     "selectRoster": "选择名册"
   },
-  "serverLink": {
-    "commonclose": "关闭",
-    "serverslinkemail": "电子邮件",
-    "serverslinklinkaccount": "关联账户",
-    "serverslinkpassword": "密码",
-    "serverslinksonoranserverslinkaccount": "Sonoran 服务器 - 关联账户"
-  },
   "ServerSessionHandler": {
     "activeSession": "活动会话",
     "ago": "之前",
@@ -6144,23 +6135,6 @@
     "startSession": "开始会话",
     "unknownAccount": "未知账户",
     "unknownTime": "未知时间"
-  },
-  "ServersIntegration": {
-    "anErrorOccuredWhileAddingAShieldFilterTr": "添加盾过滤器时发生错误。请稍后再试。",
-    "anErrorOccuredWhileAddingAShieldFirewall": "添加盾防火墙规则时发生错误。请稍后再试。",
-    "anErrorOccuredWhileGettingShieldsAvailab": "获取盾可用过滤器时发生错误。请稍后再试。",
-    "anErrorOccuredWhileGettingShieldServersT": "获取盾服务器时发生错误。请稍后再试。",
-    "AnErrorOccuredWhileGettingShieldServersT": "获取盾服务器时发生错误。请稍后再试。",
-    "anErrorOccuredWhileGettingShieldsFilters": "获取盾过滤器时发生错误。请稍后再试。",
-    "anErrorOccuredWhileGettingShieldsFirewal": "获取盾防火墙规则时发生错误。请稍后再试。",
-    "anErrorOccuredWhileLinkingSonoranServers": "链接Sonoran服务器时发生错误。请稍后再试。",
-    "anErrorOccuredWhileRemovingAShieldFilter": "移除盾过滤器时发生错误。请稍后再试。",
-    "anErrorOccuredWhileRemovingAShieldFirewa": "移除盾防火墙规则时发生错误。请稍后再试。",
-    "anErrorOccuredWhileUnlinkingSonoranServe": "取消链接Sonoran Servers时发生错误。请稍后再试。",
-    "anUnexpectedErrorOccurredPleaseContactSu": "发生意外错误。请联系支持。",
-    "areYouSureYouWantToUnlinkYourSonoranServ": "您确定要取消链接您的Sonoran Servers账户吗？",
-    "removeLink": "移除链接",
-    "serverNotRespondingOrRequestNeverLeftPle": "服务器没有响应或请求未发送，请稍后再试。"
   },
   "SharedActionsEditor": {
     "administration": "管理",
@@ -6182,56 +6156,12 @@
     "unlockMessages": "解锁消息",
     "viewChannel": "查看频道"
   },
-  "shieldFilter": {
-    "cancel": "取消",
-    "create": "创建"
-  },
-  "shieldPanel": {
-    "action": "操作：",
-    "addFilter": "添加筛选器",
-    "addRule": "添加规则",
-    "allowOrBlock": "允许或阻止IP访问您服务器的端口。",
-    "applicationFilters": "应用筛选器",
-    "attackHistory": "攻击历史",
-    "attacks": "攻击",
-    "close": "关闭",
-    "comment": "评论",
-    "commonhelp": "帮助",
-    "destination": "目标 *",
-    "destinationPort": "目标端口",
-    "filters": "过滤器",
-    "Filters": "筛选器",
-    "firewall": "防火墙",
-    "firewallRules": "防火墙规则",
-    "help": "帮助",
-    "history": "历史",
-    "learnAboutSonoranShield": "了解 Sonoran Shield",
-    "linkYourServer": "链接您的服务器",
-    "myFilters": "我的筛选器",
-    "myServers": "我的服务器：",
-    "noActiveServers": "无活动服务器",
-    "poweredByPath": "由Path.net提供支持，我们的全访问面板彻底终结网络攻击。",
-    "protocol": "协议",
-    "save": "保存",
-    "search": "搜索",
-    "sonoranShieldDocuments": "Sonoran Shield 文档",
-    "sonoranShieldKeeps": "Sonoran Shield让您的社区保持在线，否则退款。",
-    "sonoranShieldNetworkDefense": "Sonoran Shield网络防御",
-    "sonoranShieldTutorial": "Sonoran Shield 教程",
-    "sourceASN": "来源 ASN *",
-    "sourceIP": "来源 IP *",
-    "sourcePort": "源端口",
-    "sourceType": "来源类型 *",
-    "unlink": "取消链接",
-    "viewHistoricalNetworkAttacksOnYourServer": "查看服务器上的历史网络攻击。"
-  },
   "siteAi": {
     "applyToPreview": "应用到预览",
     "couldNotGenerate": "Site AI 无法生成此草稿。",
     "credits": "Site AI 积分",
     "creditsMultiplier": "{multiplier}× Site AI 积分",
     "cssSheetName": "站点 AI · {pageTitle}",
-    "description": "创建、编辑，或提问。图片为公开内容并使用 AI 点数。",
     "draftApplied": "Site AI 草稿已应用到编辑器预览。保存页面以发布它。",
     "draftInstructions": "应用到预览。保存以发布。",
     "draftReady": "草稿已就绪",

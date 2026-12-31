@@ -4645,7 +4645,8 @@
     "syncOff": "مزامنة الإذن قيد الإيقاف",
     "syncOn": "مزامنة الإذن قيد التشغيل",
     "toggleAll": "تبديل الكل",
-    "toggleShown": "إظهار/إخفاء"
+    "toggleShown": "إظهار/إخفاء",
+    "unlink": "إلغاء الربط"
   },
   "Login": {
     "activated": "مفعل",
@@ -5184,7 +5185,6 @@
         "modifyDocumentsExplanation": "منح هذا الإذن سيسمح للمستخدم بهذا الرتبة بإدارة جميع المستندات داخل محرك مجتمع Sonoran CMS.",
         "modifyIntegrationExplanation": "منح هذا الإذن سيسمح لمستخدم بهذا الرتبة بتخصيص واسترجاع بيانات اعتماد API.",
         "modifyPagesExplanation": "منح هذا الإذن سيسمح للمستخدم بهذا الرتبة بتخصيص الصفحات للمجتمع.",
-        "modifyShieldExplanation": "منح هذا الإذن سيسمح للمستخدم بتعديل إعدادات Sonoran Shield.",
         "modifyTeamSpeakExplanation": "منح هذا الإذن سيسمح للمستخدم بتعديل إعدادات تكامل TeamSpeak.",
         "modifyToolbarExplanation": "منح هذا الإذن سيسمح للمستخدم بهذا الرتبة بتخصيص إعدادات شريط الأدوات للمجتمع.",
         "protectDocumentsExplanation": "منح هذا الإذن سيسمح لمستخدم بهذا الرتبة بتمييز المستندات على أنها محمية، مما يُمكن من وضع العلامة المائية وحماية النسخ/اللصق.",
@@ -5235,7 +5235,6 @@
     "allowsMembersToChangeProfileFieldTypesWi": "يسمح للأعضاء بتغيير أنواع حقول الملف الشخصي",
     "allowsMembersToChangeRankSettingsWithinT": "يتيح للأعضاء تغيير إعدادات الرتبة ضمنت",
     "allowsMembersToChangeRosterStructuresWit": "يسمح للأعضاء بتغيير هياكل القائمة",
-    "allowsMembersToChangeSonoranShieldSettin": "السماح للأعضاء بتغيير إعدادات Sonoran Shield",
     "allowsMembersToChangeStageSettings": "يسمح للأعضاء بتغيير إعدادات المرحلة لنموذج هذا النموذج داخل إدارة النماذج في اللوحة الإدارية.",
     "allowsMembersToChangeTeamspeakIntegratio": "يسمح للأعضاء بتغيير تكامل TeamSpeak",
     "allowsMembersToChangeTheCommunityToolbar": "يتيح للأعضاء تغيير شريط أدوات المجتمع",
@@ -5344,7 +5343,6 @@
     "modifyIntegration": "تعديل تكامل API",
     "modifyPages": "تعديل الصفحات",
     "modifyProfileFields": "تعديل حقول الملف الشخصي",
-    "modifyShield": "تعديل Sonoran Shield",
     "modifyTeamSpeak": "تعديل TeamSpeak",
     "ModifyToolbar": "تعديل شريط الأدوات",
     "protectDocuments": "حماية المستندات (Drive)",
@@ -6125,13 +6123,6 @@
   "selectRoster": {
     "selectRoster": "اختر القائمة"
   },
-  "serverLink": {
-    "commonclose": "إغلاق",
-    "serverslinkemail": "البريد الإلكتروني",
-    "serverslinklinkaccount": "ربط الحساب",
-    "serverslinkpassword": "كلمة المرور",
-    "serverslinksonoranserverslinkaccount": "خوادم سونوران - ربط الحساب"
-  },
   "ServerSessionHandler": {
     "activeSession": "الجلسة النشطة",
     "ago": "منذ",
@@ -6143,23 +6134,6 @@
     "startSession": "بدء الجلسة",
     "unknownAccount": "حساب غير معروف",
     "unknownTime": "وقت غير معروف"
-  },
-  "ServersIntegration": {
-    "anErrorOccuredWhileAddingAShieldFilterTr": "حدث خطأ أثناء إضافة فلتر للحماية. حاول مرة أخرى لاحقًا.",
-    "anErrorOccuredWhileAddingAShieldFirewall": "حدث خطأ أثناء إضافة قاعدة جدار حماية للحماية. حاول مرة أخرى لاحقًا.",
-    "anErrorOccuredWhileGettingShieldsAvailab": "حدث خطأ أثناء الحصول على الفلاتر المتاحة للحماية. حاول مرة أخرى لاحقًا.",
-    "anErrorOccuredWhileGettingShieldServersT": "حدث خطأ أثناء الحصول على خوادم الحماية. حاول مرة أخرى لاحقًا.",
-    "AnErrorOccuredWhileGettingShieldServersT": "حدث خطأ أثناء الحصول على خوادم الحماية. حاول مرة أخرى لاحقًا.",
-    "anErrorOccuredWhileGettingShieldsFilters": "حدث خطأ أثناء الحصول على فلاتر الحماية. حاول مرة أخرى لاحقًا.",
-    "anErrorOccuredWhileGettingShieldsFirewal": "حدث خطأ أثناء الحصول على قواعد جدار الحماية للحماية. حاول مرة أخرى لاحقًا.",
-    "anErrorOccuredWhileLinkingSonoranServers": "حدث خطأ أثناء ربط خوادم Sonoran. حاول مرة أخرى لاحقًا.",
-    "anErrorOccuredWhileRemovingAShieldFilter": "حدث خطأ أثناء إزالة فلتر للحماية. حاول مرة أخرى لاحقًا.",
-    "anErrorOccuredWhileRemovingAShieldFirewa": "حدث خطأ أثناء إزالة قاعدة جدار حماية للحماية. حاول مرة أخرى لاحقًا.",
-    "anErrorOccuredWhileUnlinkingSonoranServe": "حدث خطأ أثناء إلغاء ربط Sonoran Servers. حاول مرة أخرى لاحقًا.",
-    "anUnexpectedErrorOccurredPleaseContactSu": "حدث خطأ غير متوقع. يرجى الاتصال بالدعم.",
-    "areYouSureYouWantToUnlinkYourSonoranServ": "هل أنت متأكد أنك تريد إلغاء ربط حساب Sonoran Servers الخاص بك؟",
-    "removeLink": "إزالة الرابط",
-    "serverNotRespondingOrRequestNeverLeftPle": "الخادم لا يستجيب أو الطلب لم يغادر أبدًا، يرجى المحاولة مرة أخرى قريبًا."
   },
   "SharedActionsEditor": {
     "administration": "إدارة",
@@ -6181,56 +6155,12 @@
     "unlockMessages": "إلغاء قفل الرسائل",
     "viewChannel": "عرض القناة"
   },
-  "shieldFilter": {
-    "cancel": "إلغاء",
-    "create": "إنشاء"
-  },
-  "shieldPanel": {
-    "action": "الإجراء:",
-    "addFilter": "إضافة فلتر",
-    "addRule": "إضافة قاعدة",
-    "allowOrBlock": "السماح أو حظر عناوين IP على منافذ الخادم الخاص بك.",
-    "applicationFilters": "فلاتر التطبيق",
-    "attackHistory": "تاريخ الهجمات",
-    "attacks": "الهجمات",
-    "close": "إغلاق",
-    "comment": "تعليق",
-    "commonhelp": "مساعدة",
-    "destination": "الوجهة *",
-    "destinationPort": "منفذ الوجهة",
-    "filters": "مرشحات",
-    "Filters": "فلاتر",
-    "firewall": "جدار الحماية",
-    "firewallRules": "قواعد الجدار الناري",
-    "help": "مساعدة",
-    "history": "السجل",
-    "learnAboutSonoranShield": "تعرف على درع سونوران",
-    "linkYourServer": "ربط الخادم الخاص بك",
-    "myFilters": "فلاتري",
-    "myServers": "خوادمي:",
-    "noActiveServers": "لا توجد خوادم نشطة",
-    "poweredByPath": "مدعوم من Path.net، تضع لوحتنا الشاملة حداً للهجمات على الشبكة مرة واحدة وإلى الأبد.",
-    "protocol": "البروتوكول",
-    "save": "حفظ",
-    "search": "بحث",
-    "sonoranShieldDocuments": "وثائق درع سونوران",
-    "sonoranShieldKeeps": "يحافظ Sonoran Shield على مجتمعك في اللعبة أو استرداد أموالك.",
-    "sonoranShieldNetworkDefense": "دفاع شبكة Sonoran Shield",
-    "sonoranShieldTutorial": "دليل درع سونوران",
-    "sourceASN": "ASN المصدر *",
-    "sourceIP": "IP المصدر *",
-    "sourcePort": "منفذ المصدر",
-    "sourceType": "نوع المصدر *",
-    "unlink": "إلغاء الربط",
-    "viewHistoricalNetworkAttacksOnYourServer": "عرض الهجمات الشبكية التاريخية على خادمك."
-  },
   "siteAi": {
     "applyToPreview": "تطبيق على المعاينة",
     "couldNotGenerate": "تعذّر على الذكاء الاصطناعي للموقع إنشاء هذه المسودة.",
     "credits": "أرصدة Site AI",
     "creditsMultiplier": "{multiplier}× أرصدة Site AI",
     "cssSheetName": "ذكاء الموقع · {pageTitle}",
-    "description": "أنشئ، حرر، أو اطرح سؤالًا. الصور عامة وتستخدم أرصدة الذكاء الاصطناعي.",
     "draftApplied": "تم تطبيق مسودة الذكاء الاصطناعي للموقع على معاينة المحرر. احفظ الصفحة لنشرها.",
     "draftInstructions": "تطبيق على المعاينة. احفظ للنشر.",
     "draftReady": "المسودة جاهزة",

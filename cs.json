@@ -4645,7 +4645,8 @@
     "syncOff": "Synchronizace oprávnění vypnuta",
     "syncOn": "Synchronizace oprávnění zapnuta",
     "toggleAll": "Přepnout vše",
-    "toggleShown": "Přepnout zobrazení"
+    "toggleShown": "Přepnout zobrazení",
+    "unlink": "Odpojit"
   },
   "Login": {
     "activated": "Aktivováno",
@@ -5184,7 +5185,6 @@
         "modifyDocumentsExplanation": "Udělení tohoto oprávnění umožní uživateli s touto hodností spravovat všechny dokumenty v rámci Sonoran CMS Community Drive.",
         "modifyIntegrationExplanation": "Udělění tohoto oprávnění umožní uživateli s touto hodností přizpůsobit a získat přihlašovací údaje API.",
         "modifyPagesExplanation": "Udělení tohoto oprávnění umožní uživateli s touto hodností přizpůsobit stránky pro komunitu.",
-        "modifyShieldExplanation": "Udělení tohoto oprávnění umožní uživateli upravit nastavení Sonoran Shield.",
         "modifyTeamSpeakExplanation": "Udělení tohoto oprávnění umožní uživateli upravit nastavení integrace TeamSpeak.",
         "modifyToolbarExplanation": "Udělení tohoto oprávnění umožní uživateli s touto hodností přizpůsobit nastavení nástrojové lišty pro komunitu.",
         "protectDocumentsExplanation": "Udělení tohoto oprávnění umožní uživateli s tímto hodnocením označit dokumenty jako chráněné, což umožňuje používat vodoznak a ochranu kopírování/vkládání.",
@@ -5235,7 +5235,6 @@
     "allowsMembersToChangeProfileFieldTypesWi": "umožňuje členům měnit typy polí profilů",
     "allowsMembersToChangeRankSettingsWithinT": "umožňuje členům měnit nastavení hodností uvnitř",
     "allowsMembersToChangeRosterStructuresWit": "umožňuje členům měnit struktury seznamu",
-    "allowsMembersToChangeSonoranShieldSettin": "umožňuje členům změnit nastavení Sonoran Shield",
     "allowsMembersToChangeStageSettings": "Umožňuje členům měnit nastavení etap pro tuto šablonu formuláře ve správě formulářů v administrátorském panelu.",
     "allowsMembersToChangeTeamspeakIntegratio": "umožňuje členům změnit integraci TeamSpeak",
     "allowsMembersToChangeTheCommunityToolbar": "umožňuje členům měnit panel nástrojů komunity",
@@ -5344,7 +5343,6 @@
     "modifyIntegration": "Upravit integraci API",
     "modifyPages": "Upravit stránky",
     "modifyProfileFields": "Upravit pole profilu",
-    "modifyShield": "Upravit Sonoran Shield",
     "modifyTeamSpeak": "Upravit TeamSpeak",
     "ModifyToolbar": "Upravit panel nástrojů",
     "protectDocuments": "Chránit Dokumenty (Drive)",
@@ -6125,13 +6123,6 @@
   "selectRoster": {
     "selectRoster": "Vybrat seznam"
   },
-  "serverLink": {
-    "commonclose": "Zavřít",
-    "serverslinkemail": "Email",
-    "serverslinklinkaccount": "Propojit účet",
-    "serverslinkpassword": "Heslo",
-    "serverslinksonoranserverslinkaccount": "Sonoran Servers - Propojit účet"
-  },
   "ServerSessionHandler": {
     "activeSession": "Aktivní relace",
     "ago": "před",
@@ -6143,23 +6134,6 @@
     "startSession": "Zahájit relaci",
     "unknownAccount": "Neznámý účet",
     "unknownTime": "Neznámý čas"
-  },
-  "ServersIntegration": {
-    "anErrorOccuredWhileAddingAShieldFilterTr": "Došlo k chybě při přidávání filtru shield. Zkuste to znovu později.",
-    "anErrorOccuredWhileAddingAShieldFirewall": "Došlo k chybě při přidávání pravidla firewallu shield. Zkuste to znovu později.",
-    "anErrorOccuredWhileGettingShieldsAvailab": "Došlo k chybě při získávání dostupných filtrů shield. Zkuste to znovu později.",
-    "anErrorOccuredWhileGettingShieldServersT": "Došlo k chybě při získávání shield serverů. Zkuste to znovu později.",
-    "AnErrorOccuredWhileGettingShieldServersT": "Došlo k chybě při získávání shield serverů. Zkuste to znovu později.",
-    "anErrorOccuredWhileGettingShieldsFilters": "Došlo k chybě při získávání filtrů shield. Zkuste to znovu později.",
-    "anErrorOccuredWhileGettingShieldsFirewal": "Došlo k chybě při získávání pravidel firewallu shield. Zkuste to znovu později.",
-    "anErrorOccuredWhileLinkingSonoranServers": "Došlo k chybě při propojení Sonoran serverů. Zkuste to znovu později.",
-    "anErrorOccuredWhileRemovingAShieldFilter": "Došlo k chybě při odstraňování filtru shield. Zkuste to znovu později.",
-    "anErrorOccuredWhileRemovingAShieldFirewa": "Došlo k chybě při odstraňování pravidla firewallu shield. Zkuste to znovu později.",
-    "anErrorOccuredWhileUnlinkingSonoranServe": "Při odpojování Sonoran Servers došlo k chybě. Zkuste to znovu později.",
-    "anUnexpectedErrorOccurredPleaseContactSu": "Došlo k neočekávané chybě. Kontaktujte prosím podporu.",
-    "areYouSureYouWantToUnlinkYourSonoranServ": "Opravdu chcete odpojit svůj účet Sonoran Servers?",
-    "removeLink": "Odstranit odkaz",
-    "serverNotRespondingOrRequestNeverLeftPle": "Server neodpovídá nebo požadavek nebyl odeslán, zkuste to prosím znovu za chvíli."
   },
   "SharedActionsEditor": {
     "administration": "Správa",
@@ -6181,56 +6155,12 @@
     "unlockMessages": "Odemknout zprávy",
     "viewChannel": "Zobrazit kanál"
   },
-  "shieldFilter": {
-    "cancel": "Zrušit",
-    "create": "Vytvořit"
-  },
-  "shieldPanel": {
-    "action": "Akce:",
-    "addFilter": "Přidat filtr",
-    "addRule": "Přidat pravidlo",
-    "allowOrBlock": "Povolit nebo blokovat IP adresy na portech vašeho serveru.",
-    "applicationFilters": "Filtry aplikace",
-    "attackHistory": "Historie útoků",
-    "attacks": "Útoky",
-    "close": "Zavřít",
-    "comment": "Komentář",
-    "commonhelp": "Nápověda",
-    "destination": "Cíl *",
-    "destinationPort": "Cílový port",
-    "filters": "Filtry",
-    "Filters": "Filtry",
-    "firewall": "Firewall",
-    "firewallRules": "Pravidla firewallu",
-    "help": "Nápověda",
-    "history": "Historie",
-    "learnAboutSonoranShield": "Zjistěte více o Sonoran Shield",
-    "linkYourServer": "Propojte svůj server",
-    "myFilters": "Moje filtry",
-    "myServers": "Moje servery:",
-    "noActiveServers": "Žádné aktivní servery",
-    "poweredByPath": "Díky Path.net, náš panel s plným přístupem jednou provždy ukončuje síťové útoky.",
-    "protocol": "Protokol",
-    "save": "Uložit",
-    "search": "Hledat",
-    "sonoranShieldDocuments": "Dokumenty Sonoran Shield",
-    "sonoranShieldKeeps": "Sonoran Shield udržuje vaši komunitu ve hře nebo vrátí peníze.",
-    "sonoranShieldNetworkDefense": "Sonoran Shield Network Defense",
-    "sonoranShieldTutorial": "Návod na Sonoran Shield",
-    "sourceASN": "Zdroj ASN *",
-    "sourceIP": "Zdroj IP *",
-    "sourcePort": "Zdrojový port",
-    "sourceType": "Typ zdroje *",
-    "unlink": "Odpojit",
-    "viewHistoricalNetworkAttacksOnYourServer": "Zobrazit historické síťové útoky na vašem serveru."
-  },
   "siteAi": {
     "applyToPreview": "Použít na náhled",
     "couldNotGenerate": "AI webu nemohla tento návrh vygenerovat.",
     "credits": "kredity Site AI",
     "creditsMultiplier": "{multiplier}× kredity Site AI",
     "cssSheetName": "Site AI · {pageTitle}",
-    "description": "Vytvořte, upravte nebo se zeptejte. Obrázky jsou veřejné a používají AI kredity.",
     "draftApplied": "Návrh Site AI byl použit do náhledu editoru. Uložte stránku, abyste ji publikovali.",
     "draftInstructions": "Použít na náhled. Uložit a publikovat.",
     "draftReady": "Koncept připraven",

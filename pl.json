@@ -4645,7 +4645,8 @@
     "syncOff": "Synchronizacja uprawnień wyłączona",
     "syncOn": "Synchronizacja uprawnień włączona",
     "toggleAll": "Przełącz wszystko",
-    "toggleShown": "Przełącz widoczność"
+    "toggleShown": "Przełącz widoczność",
+    "unlink": "Odłącz"
   },
   "Login": {
     "activated": "Aktywowany",
@@ -5184,7 +5185,6 @@
         "modifyDocumentsExplanation": "Przyznanie tego uprawnienia pozwoli użytkownikowi z tą rangą zarządzać wszystkimi dokumentami w Sonoran CMS Community Drive.",
         "modifyIntegrationExplanation": "Przyznanie tego uprawnienia pozwoli użytkownikowi z tą rangą dostosować i pobrać dane uwierzytelniające API.",
         "modifyPagesExplanation": "Przyznanie tego uprawnienia pozwoli użytkownikowi z tą rangą dostosować strony dla społeczności.",
-        "modifyShieldExplanation": "Przyznanie tego uprawnienia pozwoli użytkownikowi modyfikować ustawienia Sonoran Shield.",
         "modifyTeamSpeakExplanation": "Przyznanie tego uprawnienia pozwoli użytkownikowi modyfikować ustawienia integracji TeamSpeak.",
         "modifyToolbarExplanation": "Przyznanie tego uprawnienia pozwoli użytkownikowi z tą rangą dostosować ustawienia paska narzędzi dla społeczności.",
         "protectDocumentsExplanation": "Przyznanie tego uprawnienia pozwoli użytkownikowi z tą rangą oznaczać dokumenty jako chronione, co umożliwia znakowanie wodne i ochronę przed kopiowaniem/wklejaniem.",
@@ -5235,7 +5235,6 @@
     "allowsMembersToChangeProfileFieldTypesWi": "pozwala członkom zmieniać typy pól profilu",
     "allowsMembersToChangeRankSettingsWithinT": "pozwala członkom zmieniać ustawienia rangi w ramach T",
     "allowsMembersToChangeRosterStructuresWit": "pozwala członkom zmieniać struktury składu",
-    "allowsMembersToChangeSonoranShieldSettin": "umożliwia członkom zmianę ustawień Sonoran Shield",
     "allowsMembersToChangeStageSettings": "Pozwala członkom zmieniać ustawienia etapu dla tego szablonu formularza w Zarządzaniu Formularzami w Panelu Administracyjnym.",
     "allowsMembersToChangeTeamspeakIntegratio": "zezwalać członkom na zmianę integracji TeamSpeak",
     "allowsMembersToChangeTheCommunityToolbar": "pozwalaCzłonkomZmieniaćPasekNarzędziSpołeczności",
@@ -5344,7 +5343,6 @@
     "modifyIntegration": "Zmodyfikuj integrację API",
     "modifyPages": "Modyfikuj Strony",
     "modifyProfileFields": "Modyfikuj pola profilu",
-    "modifyShield": "Modyfikuj Sonoran Shield",
     "modifyTeamSpeak": "Zmodyfikuj TeamSpeak",
     "ModifyToolbar": "Modyfikuj pasek narzędzi",
     "protectDocuments": "Chroń Dokumenty (Drive)",
@@ -6125,13 +6123,6 @@
   "selectRoster": {
     "selectRoster": "Wybierz listę"
   },
-  "serverLink": {
-    "commonclose": "Zamknij",
-    "serverslinkemail": "Email",
-    "serverslinklinkaccount": "Połącz konto",
-    "serverslinkpassword": "Hasło",
-    "serverslinksonoranserverslinkaccount": "Sonoran Servers - Połącz konto"
-  },
   "ServerSessionHandler": {
     "activeSession": "Aktywna sesja",
     "ago": "temu",
@@ -6143,23 +6134,6 @@
     "startSession": "Rozpocznij sesję",
     "unknownAccount": "Nieznane konto",
     "unknownTime": "Nieznany czas"
-  },
-  "ServersIntegration": {
-    "anErrorOccuredWhileAddingAShieldFilterTr": "Wystąpił błąd podczas dodawania filtra osłonowego. Spróbuj ponownie później.",
-    "anErrorOccuredWhileAddingAShieldFirewall": "Wystąpił błąd podczas dodawania reguły zapory osłonowej. Spróbuj ponownie później.",
-    "anErrorOccuredWhileGettingShieldsAvailab": "Wystąpił błąd podczas pobierania dostępnych filtrów osłonowych. Spróbuj ponownie później.",
-    "anErrorOccuredWhileGettingShieldServersT": "Wystąpił błąd podczas pobierania serwerów osłonowych. Spróbuj ponownie później.",
-    "AnErrorOccuredWhileGettingShieldServersT": "Wystąpił błąd podczas pobierania serwerów osłonowych. Spróbuj ponownie później.",
-    "anErrorOccuredWhileGettingShieldsFilters": "Wystąpił błąd podczas pobierania filtrów osłonowych. Spróbuj ponownie później.",
-    "anErrorOccuredWhileGettingShieldsFirewal": "Wystąpił błąd podczas pobierania reguł zapory osłonowej. Spróbuj ponownie później.",
-    "anErrorOccuredWhileLinkingSonoranServers": "Wystąpił błąd podczas łączenia z serwerami Sonoran. Spróbuj ponownie później.",
-    "anErrorOccuredWhileRemovingAShieldFilter": "Wystąpił błąd podczas usuwania filtra osłonowego. Spróbuj ponownie później.",
-    "anErrorOccuredWhileRemovingAShieldFirewa": "Wystąpił błąd podczas usuwania reguły zapory osłonowej. Spróbuj ponownie później.",
-    "anErrorOccuredWhileUnlinkingSonoranServe": "Wystąpił błąd podczas odłączania Sonoran Servers. Spróbuj ponownie później.",
-    "anUnexpectedErrorOccurredPleaseContactSu": "Wystąpił nieoczekiwany błąd. Skontaktuj się z pomocą techniczną.",
-    "areYouSureYouWantToUnlinkYourSonoranServ": "Czy na pewno chcesz odłączyć swoje konto Sonoran Servers?",
-    "removeLink": "Usuń link",
-    "serverNotRespondingOrRequestNeverLeftPle": "Serwer nie odpowiada lub żądanie nie zostało wysłane, spróbuj ponownie za chwilę."
   },
   "SharedActionsEditor": {
     "administration": "Administracja",
@@ -6181,56 +6155,12 @@
     "unlockMessages": "Odblokuj Wiadomości",
     "viewChannel": "Wyświetl Kanał"
   },
-  "shieldFilter": {
-    "cancel": "Anuluj",
-    "create": "Utwórz"
-  },
-  "shieldPanel": {
-    "action": "Akcja:",
-    "addFilter": "Dodaj filtr",
-    "addRule": "Dodaj zasadę",
-    "allowOrBlock": "Zezwalaj lub blokuj adresy IP na portach Twojego serwera.",
-    "applicationFilters": "Filtry aplikacji",
-    "attackHistory": "Historia ataków",
-    "attacks": "Ataki",
-    "close": "Zamknij",
-    "comment": "Komentarz",
-    "commonhelp": "Pomoc",
-    "destination": "Miejsce docelowe *",
-    "destinationPort": "Port docelowy",
-    "filters": "Filtry",
-    "Filters": "Filtry",
-    "firewall": "Zapora",
-    "firewallRules": "Zasady zapory",
-    "help": "Pomoc",
-    "history": "Historia",
-    "learnAboutSonoranShield": "Dowiedz się o Sonoran Shield",
-    "linkYourServer": "Połącz swój serwer",
-    "myFilters": "Moje filtry",
-    "myServers": "Moje serwery:",
-    "noActiveServers": "Brak aktywnych serwerów",
-    "poweredByPath": "Dzięki Path.net, nasz panel dostępu kończy ataki sieciowe raz na zawsze.",
-    "protocol": "Protokół",
-    "save": "Zapisz",
-    "search": "Szukaj",
-    "sonoranShieldDocuments": "Dokumenty Sonoran Shield",
-    "sonoranShieldKeeps": "Sonoran Shield utrzymuje Twoją społeczność w grze lub zwraca pieniądze.",
-    "sonoranShieldNetworkDefense": "Sonoran Shield Network Defense",
-    "sonoranShieldTutorial": "Samouczek Sonoran Shield",
-    "sourceASN": "Źródło ASN *",
-    "sourceIP": "Źródło IP *",
-    "sourcePort": "Port źródłowy",
-    "sourceType": "Typ źródła *",
-    "unlink": "Odłącz",
-    "viewHistoricalNetworkAttacksOnYourServer": "Wyświetl historyczne ataki sieciowe na swój serwer."
-  },
   "siteAi": {
     "applyToPreview": "Zastosuj do podglądu",
     "couldNotGenerate": "Site AI nie mógł wygenerować tego szkicu.",
     "credits": "kredyty Site AI",
     "creditsMultiplier": "{multiplier}× kredyty Site AI",
     "cssSheetName": "Site AI · {pageTitle}",
-    "description": "Twórz, edytuj lub zadaj pytanie. Obrazy są publiczne i używają kredytów AI.",
     "draftApplied": "Wersja robocza Site AI zastosowana do podglądu edytora. Zapisz stronę, aby ją opublikować.",
     "draftInstructions": "Zastosuj do podglądu. Zapisz, aby opublikować.",
     "draftReady": "Wersja robocza gotowa",

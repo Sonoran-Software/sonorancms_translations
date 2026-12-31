@@ -4645,7 +4645,8 @@
     "syncOff": "Oikeuksien synkronointi pois päältä",
     "syncOn": "Oikeuksien synkronointi päällä",
     "toggleAll": "Vaihda kaikki",
-    "toggleShown": "Näytä/piilota"
+    "toggleShown": "Näytä/piilota",
+    "unlink": "Poista linkitys"
   },
   "Login": {
     "activated": "Aktivoitu",
@@ -5184,7 +5185,6 @@
         "modifyDocumentsExplanation": "Tämän luvan myöntäminen sallii tämän arvon käyttäjän hallita kaikkia asiakirjoja Sonoran CMS Community Drivessa.",
         "modifyIntegrationExplanation": "Tämän luvan myöntäminen antaa tämän arvon käyttäjälle oikeuden mukauttaa ja hakea API-tunnistetietoja.",
         "modifyPagesExplanation": "Tämän luvan myöntäminen sallii tämän arvon käyttäjän mukauttaa yhteisön sivuja.",
-        "modifyShieldExplanation": "Tämän luvan myöntäminen sallii käyttäjän muokata Sonoran Shield -asetuksia.",
         "modifyTeamSpeakExplanation": "Tämän luvan myöntäminen sallii käyttäjän muokata TeamSpeak-integraation asetuksia.",
         "modifyToolbarExplanation": "Tämän luvan myöntäminen sallii tämän arvon käyttäjän mukauttaa yhteisön työkalupalkin asetuksia.",
         "protectDocumentsExplanation": "Tämän oikeuden myöntäminen antaa tähän arvoon kuuluvalle käyttäjälle mahdollisuuden merkitä asiakirjat suojatuiksi, mikä mahdollistaa vesileimojen lisäämisen ja kopioinnin/liittämisen suojan.",
@@ -5235,7 +5235,6 @@
     "allowsMembersToChangeProfileFieldTypesWi": "sallii jäsenten muuttaa profiilikenttätyyppejä",
     "allowsMembersToChangeRankSettingsWithinT": "sallii jäsenten muuttaa sijoitusasetuksia",
     "allowsMembersToChangeRosterStructuresWit": "antaa jäsenten muuttaa kokoonpanon rakenteita",
-    "allowsMembersToChangeSonoranShieldSettin": "antaa jäsenille mahdollisuuden muuttaa Sonoran Shield -asetuksia",
     "allowsMembersToChangeStageSettings": "Antaa jäsenille mahdollisuuden muuttaa tämän lomakepohjan vaiheen asetuksia Lomakkeiden hallinnassa hallintapaneelissa.",
     "allowsMembersToChangeTeamspeakIntegratio": "salliiJäsentenMuokataTeamspeakIntegratiiv",
     "allowsMembersToChangeTheCommunityToolbar": "sallii jäsenille yhteisön työkalupalkin muuttamisen",
@@ -5344,7 +5343,6 @@
     "modifyIntegration": "Muokkaa API-integraatiota",
     "modifyPages": "Muokkaa sivuja",
     "modifyProfileFields": "Muokkaa profiilikenttiä",
-    "modifyShield": "Muokkaa Sonoran Shieldia",
     "modifyTeamSpeak": "Muokkaa TeamSpeakia",
     "ModifyToolbar": "Muokkaa työkalupalkkia",
     "protectDocuments": "Suojaa asiakirjat (Drive)",
@@ -6125,13 +6123,6 @@
   "selectRoster": {
     "selectRoster": "Valitse luettelo"
   },
-  "serverLink": {
-    "commonclose": "Sulje",
-    "serverslinkemail": "Sähköposti",
-    "serverslinklinkaccount": "Linkitä tili",
-    "serverslinkpassword": "Salasana",
-    "serverslinksonoranserverslinkaccount": "Sonoran Servers - Linkitä tili"
-  },
   "ServerSessionHandler": {
     "activeSession": "Aktiivinen istunto",
     "ago": "sitten",
@@ -6143,23 +6134,6 @@
     "startSession": "Aloita istunto",
     "unknownAccount": "Tuntematon tili",
     "unknownTime": "Tuntematon aika"
-  },
-  "ServersIntegration": {
-    "anErrorOccuredWhileAddingAShieldFilterTr": "Virhe tapahtui suojasuodattimen lisäämisen aikana. Yritä myöhemmin uudelleen.",
-    "anErrorOccuredWhileAddingAShieldFirewall": "Virhe tapahtui suojapalomuurisäännön lisäämisen aikana. Yritä myöhemmin uudelleen.",
-    "anErrorOccuredWhileGettingShieldsAvailab": "Virhe tapahtui suojasuodattimien saatavuuden hakemisen aikana. Yritä myöhemmin uudelleen.",
-    "anErrorOccuredWhileGettingShieldServersT": "Virhe tapahtui suojapalvelimien hakemisen aikana. Yritä myöhemmin uudelleen.",
-    "AnErrorOccuredWhileGettingShieldServersT": "Virhe tapahtui suojapalvelimien hakemisen aikana. Yritä myöhemmin uudelleen.",
-    "anErrorOccuredWhileGettingShieldsFilters": "Virhe tapahtui suojasuodattimien hakemisen aikana. Yritä myöhemmin uudelleen.",
-    "anErrorOccuredWhileGettingShieldsFirewal": "Virhe tapahtui suojapalomuurisääntöjen hakemisen aikana. Yritä myöhemmin uudelleen.",
-    "anErrorOccuredWhileLinkingSonoranServers": "Virhe tapahtui Sonoran-palvelimien linkittämisen aikana. Yritä myöhemmin uudelleen.",
-    "anErrorOccuredWhileRemovingAShieldFilter": "Virhe tapahtui suojasuodattimen poistamisen aikana. Yritä myöhemmin uudelleen.",
-    "anErrorOccuredWhileRemovingAShieldFirewa": "Virhe tapahtui suojapalomuurisäännön poistamisen aikana. Yritä myöhemmin uudelleen.",
-    "anErrorOccuredWhileUnlinkingSonoranServe": "Tapahtui virhe, kun yritettiin poistaa linkitystä Sonoran Servers -tililtä. Yritä uudelleen myöhemmin.",
-    "anUnexpectedErrorOccurredPleaseContactSu": "Tapahtui odottamaton virhe. Ota yhteyttä tukeen.",
-    "areYouSureYouWantToUnlinkYourSonoranServ": "Oletko varma, että haluat poistaa linkityksen Sonoran Servers -tililtäsi?",
-    "removeLink": "Poista linkki",
-    "serverNotRespondingOrRequestNeverLeftPle": "Palvelin ei vastaa tai pyyntö ei lähtenyt, yritä uudelleen hetken kuluttua."
   },
   "SharedActionsEditor": {
     "administration": "Hallinto",
@@ -6181,56 +6155,12 @@
     "unlockMessages": "Avaa viestit",
     "viewChannel": "Näytä kanava"
   },
-  "shieldFilter": {
-    "cancel": "Peruuta",
-    "create": "Luo"
-  },
-  "shieldPanel": {
-    "action": "Toiminto:",
-    "addFilter": "Lisää suodatin",
-    "addRule": "Lisää sääntö",
-    "allowOrBlock": "Salli tai estä IP-osoitteet palvelimesi porteilla.",
-    "applicationFilters": "Sovellussuodattimet",
-    "attackHistory": "Hyökkäyshistoria",
-    "attacks": "Hyökkäykset",
-    "close": "Sulje",
-    "comment": "Kommentoi",
-    "commonhelp": "Apua",
-    "destination": "Kohde *",
-    "destinationPort": "Kohdeportti",
-    "filters": "Suodattimet",
-    "Filters": "Suodattimet",
-    "firewall": "Palomuuri",
-    "firewallRules": "Palomuurisäännöt",
-    "help": "Apua",
-    "history": "Historia",
-    "learnAboutSonoranShield": "Opi Sonoran Shieldista",
-    "linkYourServer": "Linkitä palvelimesi",
-    "myFilters": "Omat suodattimet",
-    "myServers": "Palvelimeni:",
-    "noActiveServers": "Ei aktiivisia palvelimia",
-    "poweredByPath": "Path.netin tukemana, all-access-paneelimme lopettaa verkkohyökkäykset lopullisesti.",
-    "protocol": "Protokolla",
-    "save": "Tallenna",
-    "search": "Haku",
-    "sonoranShieldDocuments": "Sonoran Shield -dokumentit",
-    "sonoranShieldKeeps": "Sonoran Shield pitää yhteisösi pelissä tai rahasi takaisin.",
-    "sonoranShieldNetworkDefense": "Sonoran Shield -verkkopuolustus",
-    "sonoranShieldTutorial": "Sonoran Shield -opas",
-    "sourceASN": "Lähde ASN *",
-    "sourceIP": "Lähde IP *",
-    "sourcePort": "Lähdeportti",
-    "sourceType": "Lähdetyyppi *",
-    "unlink": "Poista linkitys",
-    "viewHistoricalNetworkAttacksOnYourServer": "Näytä palvelimesi historialliset verkkohyökkäykset."
-  },
   "siteAi": {
     "applyToPreview": "Käytä esikatseluun",
     "couldNotGenerate": "Sivusto-AI ei voinut luoda tätä luonnosta.",
     "credits": "Site AI -hyvitykset",
     "creditsMultiplier": "{multiplier}× Site AI -hyvitykset",
     "cssSheetName": "Site AI · {pageTitle}",
-    "description": "Rakenna, muokkaa tai kysy kysymys. Kuvat ovat julkisia ja käyttävät AI-krediittejä.",
     "draftApplied": "Sivun AI-luonnos on otettu käyttöön editorin esikatselussa. Tallenna sivu julkaistaksesi sen.",
     "draftInstructions": "Käytä esikatseluun. Tallenna julkaistaksesi.",
     "draftReady": "Luonnos valmis",
