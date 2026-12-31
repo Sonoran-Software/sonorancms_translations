@@ -389,7 +389,10 @@
   },
   "AllowDenyPermissionSelect": {
     "filterRanks": "Filter Ranks",
-    "thereWasAnIssueUpdatingTheDepartmentRank": "There was an issue updating the group ranks."
+    "thereWasAnIssueUpdatingTheDepartmentRank": "There was an issue updating the group ranks.",
+    "rankSearch": "Filter ranks",
+    "filterAllowed": "Filter allowed ranks",
+    "filterDenied": "Filter denied ranks"
   },
   "ApiIntegration": {
     "1SecAgo": "1 Sec ago",
@@ -434,7 +437,14 @@
     "unsuccessfullySavedServersCheckTheConsol": "Unsuccessfully saved servers, check the console and contact support.",
     "unsuccessfullySetANewApiKeyCheckTheConso": "Unsuccessfully set a new API key, check the console and contact support.",
     "yes": "Yes",
-    "youDoNotHavePermissionsForTheApiKey": "You do not have permissions for the API Key."
+    "youDoNotHavePermissionsForTheApiKey": "You do not have permissions for the API Key.",
+    "credentials": "API credentials",
+    "keyLabel": "API key",
+    "copy": "Copy",
+    "editId": "Edit ID",
+    "replaceKey": "Replace key",
+    "replaceKeyPrompt": "Replace CMS API key?",
+    "replaceKeyWarning": "The current key will stop working."
   },
   "applicationViewer": {
     "formAttachments": "Form Attachments",
@@ -730,7 +740,20 @@
     "tempRestoreTablesThreeDays": "Temporary restore tables are kept for three days.",
     "title": "Community Backups",
     "unableToLoadSnapshots": "Unable to load snapshots.",
-    "unknown": "Unknown"
+    "unknown": "Unknown",
+    "heading": "Backups",
+    "planEnabled": "Pro enabled",
+    "planRequired": "Pro required",
+    "refresh": "Refresh",
+    "sourceHeading": "Source",
+    "statusHeading": "Status",
+    "sizeHeading": "Size",
+    "restoresHeading": "Restores",
+    "requestFor": "Request restore for {date}",
+    "restoreCount": "{count} restore | {count} restores",
+    "categories": "Categories",
+    "lockWarning": "Restoring locks the community.",
+    "linkedResync": "Linked services resync afterward."
   },
   "BanConfiguration": {
     "applyBan": "Apply Ban",
@@ -1742,7 +1765,20 @@
     "unsuccessfullyRemovedCustomDomainContact": "Unsuccessfully removed custom domain, contact support if this persists.",
     "unsuccessfullySetNewCustomDomainThisIsUs": "Unsuccessfully set new custom domain, this is usually caused by domain that hasnt propogated yet or hasnt been setup completely! Make sure to review the guide on the Custom Domain System.",
     "youCannotObviouslySetTheCustomDomainToSo": "You cannot obviously set the custom domain to sonorancms.com, if you want to remove the custom domain just click the remove button.",
-    "youMustOwnYourDomainName": "You must own your Domain name!"
+    "youMustOwnYourDomainName": "You must own your Domain name!",
+    "title": "Custom domain",
+    "setupGuide": "Setup guide",
+    "freeUrl": "Free community URL",
+    "copy": "Copy",
+    "copyValue": "Copy {value}",
+    "domainOwned": "Domain you own",
+    "clear": "Clear domain",
+    "next": "Next",
+    "back": "Back",
+    "records": "DNS records",
+    "save": "Set custom domain",
+    "connected": "Connected domain",
+    "remove": "Remove custom domain"
   },
   "CustomizationEditor": {
     "advanced": "Advanced",
@@ -3272,7 +3308,18 @@
     "vehicleRestrictions": "Vehicle Restrictions",
     "whitelist": "Whitelist",
     "whitelistActionDesc": "This action runs when a player with a non-whitelisted rank joins the team.",
-    "zoneEnforcement": "Zone Enforcement"
+    "zoneEnforcement": "Zone Enforcement",
+    "requiredAccounts": "Required accounts",
+    "linkAccount": "Link {provider} to CMS",
+    "requireRobloxLinkTooltip": "Requires a Roblox account linked to CMS.",
+    "allowedRanks": "Allowed ranks",
+    "deniedRanks": "Denied ranks",
+    "denyOverrides": "Deny overrides allow.",
+    "teamLimits": "Team restrictions",
+    "noLimit": "No limit",
+    "playerLimit": "Player limit: {limit}",
+    "bypassRanks": "Bypass ranks",
+    "limitPlayers": "Limit players"
   },
   "ErrorNotFound": {
     "404": "404",
@@ -4325,7 +4372,13 @@
     "whitelist": "Whitelist",
     "withADuplicate": "with a duplicate",
     "yes": "Yes",
-    "youDoNotHavePermissionsForThisGameServer": "You do not have permissions for this game server"
+    "youDoNotHavePermissionsForThisGameServer": "You do not have permissions for this game server",
+    "newRoster": "New roster",
+    "editRoster": "Edit",
+    "selectedRankCount": "1 selected rank | {count} selected ranks",
+    "deleteRosterNamed": "Delete {name}",
+    "deleteRosterTitle": "Delete roster?",
+    "deleteRosterMessage": "{name} will be removed from your community."
   },
   "indexPage": {
     "aIAutomation": "AI Automation",
